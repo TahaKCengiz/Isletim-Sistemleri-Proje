@@ -1,0 +1,2157 @@
+[   0.000] BAŞLANGIÇ t=60 işçi=9 demo=1
+[   0.001] C1 A kilidini aldı
+[   0.002] C1 A kilidini kubDelikıraktı
+[   0.002] C1 BEKLEME boş A
+[   0.002] C2 B kilidini aldı
+[   0.002] C2 B kilidini kubDelikıraktı
+[   0.002] C2 BEKLEME boş B
+[   0.002] C4 B kilidini aldı
+[   0.002] C4 B kilidini kubDelikıraktı
+[   0.002] C4 BEKLEME boş B
+[   0.002] C5 A kilidini aldı
+[   0.002] C5 A kilidini kubDelikıraktı
+[   0.002] C5 BEKLEME boş A
+[   0.002] C3 A kilidini aldı
+[   0.002] C3 A kilidini kubDelikıraktı
+[   0.003] C3 BEKLEME boş A
+[   0.003] İZLEYİCİ bloke=5 kilit=0 boş=5 dolu=0 deadlock=hayır
+[   0.017] P1 A kilidini aldı
+[   0.017] P1 ÜRETİM A değer=1 doluluk=1/5
+[   0.017] P1 A kilidini kubDelikıraktı
+[   0.017] C1 A kilidini aldı
+[   0.017] C1 TÜKETİM A değer=1 doluluk=0/5
+[   0.018] C1 A kilidini kubDelikıraktı
+[   0.018] P4 B kilidini aldı
+[   0.018] P4 ÜRETİM B değer=2 doluluk=1/5
+[   0.018] P4 B kilidini kubDelikıraktı
+[   0.018] P2 A kilidini aldı
+[   0.018] P2 ÜRETİM A değer=3 doluluk=1/5
+[   0.018] P2 A kilidini kubDelikıraktı
+[   0.018] C3 A kilidini aldı
+[   0.018] C3 TÜKETİM A değer=3 doluluk=0/5
+[   0.018] C3 A kilidini kubDelikıraktı
+[   0.018] P3 B kilidini aldı
+[   0.018] P3 ÜRETİM B değer=4 doluluk=2/5
+[   0.019] P3 B kilidini kubDelikıraktı
+[   0.019] C4 B kilidini aldı
+[   0.019] C4 TÜKETİM B değer=2 doluluk=1/5
+[   0.019] C4 B kilidini kubDelikıraktı
+[   0.019] C2 B kilidini aldı
+[   0.019] C2 TÜKETİM B değer=4 doluluk=0/5
+[   0.019] C2 B kilidini kubDelikıraktı
+[   0.032] C4 B kilidini aldı
+[   0.032] C4 B kilidini kubDelikıraktı
+[   0.033] C4 BEKLEME boş B
+[   0.033] P3 B kilidini aldı
+[   0.033] P3 ÜRETİM B değer=5 doluluk=1/5
+[   0.033] P3 B kilidini kubDelikıraktı
+[   0.033] C4 B kilidini aldı
+[   0.033] C4 TÜKETİM B değer=5 doluluk=0/5
+[   0.033] C4 B kilidini kubDelikıraktı
+[   0.033] C3 A kilidini aldı
+[   0.033] C3 A kilidini kubDelikıraktı
+[   0.033] C3 BEKLEME boş A
+[   0.033] C1 A kilidini aldı
+[   0.033] C1 A kilidini kubDelikıraktı
+[   0.033] C1 BEKLEME boş A
+[   0.034] P2 A kilidini aldı
+[   0.034] P2 ÜRETİM A değer=6 doluluk=1/5
+[   0.034] P2 A kilidini kubDelikıraktı
+[   0.034] C1 A kilidini aldı
+[   0.034] C1 TÜKETİM A değer=6 doluluk=0/5
+[   0.034] C1 A kilidini kubDelikıraktı
+[   0.034] C2 B kilidini aldı
+[   0.034] C2 B kilidini kubDelikıraktı
+[   0.034] C2 BEKLEME boş B
+[   0.034] P1 A kilidini aldı
+[   0.034] P1 ÜRETİM A değer=7 doluluk=1/5
+[   0.034] P1 A kilidini kubDelikıraktı
+[   0.034] C3 A kilidini aldı
+[   0.034] C3 TÜKETİM A değer=7 doluluk=0/5
+[   0.034] C3 A kilidini kubDelikıraktı
+[   0.034] P4 B kilidini aldı
+[   0.034] P4 ÜRETİM B değer=8 doluluk=1/5
+[   0.035] P4 B kilidini kubDelikıraktı
+[   0.035] C2 B kilidini aldı
+[   0.035] C2 TÜKETİM B değer=8 doluluk=0/5
+[   0.035] C2 B kilidini kubDelikıraktı
+[   0.048] P4 B kilidini aldı
+[   0.048] P4 ÜRETİM B değer=9 doluluk=1/5
+[   0.048] P4 B kilidini kubDelikıraktı
+[   0.049] P3 B kilidini aldı
+[   0.049] P3 ÜRETİM B değer=10 doluluk=2/5
+[   0.049] P3 B kilidini kubDelikıraktı
+[   0.049] P1 A kilidini aldı
+[   0.049] P1 ÜRETİM A değer=11 doluluk=1/5
+[   0.049] P1 A kilidini kubDelikıraktı
+[   0.049] C5 A kilidini aldı
+[   0.049] C5 TÜKETİM A değer=11 doluluk=0/5
+[   0.049] C5 A kilidini kubDelikıraktı
+[   0.049] C4 B kilidini aldı
+[   0.049] C4 TÜKETİM B değer=9 doluluk=1/5
+[   0.049] C4 B kilidini kubDelikıraktı
+[   0.049] C1 A kilidini aldı
+[   0.050] C1 A kilidini kubDelikıraktı
+[   0.050] C1 BEKLEME boş A
+[   0.050] C3 A kilidini aldı
+[   0.050] C3 A kilidini kubDelikıraktı
+[   0.050] C3 BEKLEME boş A
+[   0.050] C2 B kilidini aldı
+[   0.050] C2 TÜKETİM B değer=10 doluluk=0/5
+[   0.050] C2 B kilidini kubDelikıraktı
+[   0.050] P2 A kilidini aldı
+[   0.050] P2 ÜRETİM A değer=12 doluluk=1/5
+[   0.050] P2 A kilidini kubDelikıraktı
+[   0.050] C1 A kilidini aldı
+[   0.050] C1 TÜKETİM A değer=12 doluluk=0/5
+[   0.050] C1 A kilidini kubDelikıraktı
+[   0.064] P2 A kilidini aldı
+[   0.064] P2 ÜRETİM A değer=13 doluluk=1/5
+[   0.065] P2 A kilidini kubDelikıraktı
+[   0.065] C3 A kilidini aldı
+[   0.065] C3 TÜKETİM A değer=13 doluluk=0/5
+[   0.065] C3 A kilidini kubDelikıraktı
+[   0.065] C2 B kilidini aldı
+[   0.065] C2 B kilidini kubDelikıraktı
+[   0.065] C2 BEKLEME boş B
+[   0.065] P3 B kilidini aldı
+[   0.065] P3 ÜRETİM B değer=14 doluluk=1/5
+[   0.065] P3 B kilidini kubDelikıraktı
+[   0.065] C2 B kilidini aldı
+[   0.065] C2 TÜKETİM B değer=14 doluluk=0/5
+[   0.065] C2 B kilidini kubDelikıraktı
+[   0.066] C4 B kilidini aldı
+[   0.066] C4 B kilidini kubDelikıraktı
+[   0.066] C4 BEKLEME boş B
+[   0.066] P4 B kilidini aldı
+[   0.066] P4 ÜRETİM B değer=15 doluluk=1/5
+[   0.066] P4 B kilidini kubDelikıraktı
+[   0.066] C4 B kilidini aldı
+[   0.066] C4 TÜKETİM B değer=15 doluluk=0/5
+[   0.066] C4 B kilidini kubDelikıraktı
+[   0.066] C1 A kilidini aldı
+[   0.066] C1 A kilidini kubDelikıraktı
+[   0.066] C1 BEKLEME boş A
+[   0.066] P1 A kilidini aldı
+[   0.066] P1 ÜRETİM A değer=16 doluluk=1/5
+[   0.066] P1 A kilidini kubDelikıraktı
+[   0.066] C1 A kilidini aldı
+[   0.066] C1 TÜKETİM A değer=16 doluluk=0/5
+[   0.066] C1 A kilidini kubDelikıraktı
+[   0.067] C5 A kilidini aldı
+[   0.067] C5 A kilidini kubDelikıraktı
+[   0.067] C5 BEKLEME boş A
+[   0.080] P2 A kilidini aldı
+[   0.081] P2 ÜRETİM A değer=17 doluluk=1/5
+[   0.081] P2 A kilidini kubDelikıraktı
+[   0.081] C5 A kilidini aldı
+[   0.081] C5 TÜKETİM A değer=17 doluluk=0/5
+[   0.081] C5 A kilidini kubDelikıraktı
+[   0.081] C4 B kilidini aldı
+[   0.081] C4 B kilidini kubDelikıraktı
+[   0.081] C4 BEKLEME boş B
+[   0.081] C3 A kilidini aldı
+[   0.081] C3 A kilidini kubDelikıraktı
+[   0.081] C3 BEKLEME boş A
+[   0.081] P4 B kilidini aldı
+[   0.081] P4 ÜRETİM B değer=18 doluluk=1/5
+[   0.081] P4 B kilidini kubDelikıraktı
+[   0.081] C2 B kilidini aldı
+[   0.082] C2 TÜKETİM B değer=18 doluluk=0/5
+[   0.082] C2 B kilidini kubDelikıraktı
+[   0.082] C1 A kilidini aldı
+[   0.082] C1 A kilidini kubDelikıraktı
+[   0.082] C1 BEKLEME boş A
+[   0.082] P3 B kilidini aldı
+[   0.082] P3 ÜRETİM B değer=19 doluluk=1/5
+[   0.082] P3 B kilidini kubDelikıraktı
+[   0.082] C4 B kilidini aldı
+[   0.082] C4 TÜKETİM B değer=19 doluluk=0/5
+[   0.082] C4 B kilidini kubDelikıraktı
+[   0.082] P1 A kilidini aldı
+[   0.082] P1 ÜRETİM A değer=20 doluluk=1/5
+[   0.082] P1 A kilidini kubDelikıraktı
+[   0.082] C3 A kilidini aldı
+[   0.082] C3 TÜKETİM A değer=20 doluluk=0/5
+[   0.082] C3 A kilidini kubDelikıraktı
+[   0.096] C5 A kilidini aldı
+[   0.096] C5 A kilidini kubDelikıraktı
+[   0.096] C5 BEKLEME boş A
+[   0.096] C4 B kilidini aldı
+[   0.097] C4 B kilidini kubDelikıraktı
+[   0.097] C4 BEKLEME boş B
+[   0.097] C2 B kilidini aldı
+[   0.097] C2 B kilidini kubDelikıraktı
+[   0.097] C2 BEKLEME boş B
+[   0.097] P1 A kilidini aldı
+[   0.097] P1 ÜRETİM A değer=21 doluluk=1/5
+[   0.097] P1 A kilidini kubDelikıraktı
+[   0.097] P4 B kilidini aldı
+[   0.097] P4 ÜRETİM B değer=22 doluluk=1/5
+[   0.097] P4 B kilidini kubDelikıraktı
+[   0.097] C2 B kilidini aldı
+[   0.098] C2 TÜKETİM B değer=22 doluluk=0/5
+[   0.098] C2 B kilidini kubDelikıraktı
+[   0.098] C5 A kilidini aldı
+[   0.098] C5 TÜKETİM A değer=21 doluluk=0/5
+[   0.098] C5 A kilidini kubDelikıraktı
+[   0.098] P3 B kilidini aldı
+[   0.098] P3 ÜRETİM B değer=23 doluluk=1/5
+[   0.098] P3 B kilidini kubDelikıraktı
+[   0.098] P2 A kilidini aldı
+[   0.098] P2 ÜRETİM A değer=24 doluluk=1/5
+[   0.098] P2 A kilidini kubDelikıraktı
+[   0.098] C3 A kilidini aldı
+[   0.098] C3 TÜKETİM A değer=24 doluluk=0/5
+[   0.098] C3 A kilidini kubDelikıraktı
+[   0.099] C4 B kilidini aldı
+[   0.099] C4 TÜKETİM B değer=23 doluluk=0/5
+[   0.099] C4 B kilidini kubDelikıraktı
+[   0.112] C4 B kilidini aldı
+[   0.112] C4 B kilidini kubDelikıraktı
+[   0.112] C4 BEKLEME boş B
+[   0.112] P2 A kilidini aldı
+[   0.112] P2 ÜRETİM A değer=25 doluluk=1/5
+[   0.112] P2 A kilidini kubDelikıraktı
+[   0.113] P1 A kilidini aldı
+[   0.113] P1 ÜRETİM A değer=26 doluluk=2/5
+[   0.113] P1 A kilidini kubDelikıraktı
+[   0.113] P4 B kilidini aldı
+[   0.113] P4 ÜRETİM B değer=27 doluluk=1/5
+[   0.113] P4 B kilidini kubDelikıraktı
+[   0.113] C4 B kilidini aldı
+[   0.113] C4 TÜKETİM B değer=27 doluluk=0/5
+[   0.113] C4 B kilidini kubDelikıraktı
+[   0.113] C1 A kilidini aldı
+[   0.113] C1 TÜKETİM A değer=25 doluluk=1/5
+[   0.113] C1 A kilidini kubDelikıraktı
+[   0.113] C5 A kilidini aldı
+[   0.113] C5 TÜKETİM A değer=26 doluluk=0/5
+[   0.113] C5 A kilidini kubDelikıraktı
+[   0.113] C3 A kilidini aldı
+[   0.114] C3 A kilidini kubDelikıraktı
+[   0.114] C3 BEKLEME boş A
+[   0.114] P3 B kilidini aldı
+[   0.114] P3 ÜRETİM B değer=28 doluluk=1/5
+[   0.114] P3 B kilidini kubDelikıraktı
+[   0.114] C2 B kilidini aldı
+[   0.114] C2 TÜKETİM B değer=28 doluluk=0/5
+[   0.114] C2 B kilidini kubDelikıraktı
+[   0.128] C4 B kilidini aldı
+[   0.128] C4 B kilidini kubDelikıraktı
+[   0.129] C4 BEKLEME boş B
+[   0.129] C2 B kilidini aldı
+[   0.129] C2 B kilidini kubDelikıraktı
+[   0.129] C2 BEKLEME boş B
+[   0.129] C1 A kilidini aldı
+[   0.129] C1 A kilidini kubDelikıraktı
+[   0.129] C1 BEKLEME boş A
+[   0.129] C5 A kilidini aldı
+[   0.129] C5 A kilidini kubDelikıraktı
+[   0.129] C5 BEKLEME boş A
+[   0.129] P2 A kilidini aldı
+[   0.129] P2 ÜRETİM A değer=29 doluluk=1/5
+[   0.129] P2 A kilidini kubDelikıraktı
+[   0.130] C5 A kilidini aldı
+[   0.130] C5 TÜKETİM A değer=29 doluluk=0/5
+[   0.130] C5 A kilidini kubDelikıraktı
+[   0.130] P4 B kilidini aldı
+[   0.130] P4 ÜRETİM B değer=30 doluluk=1/5
+[   0.130] P4 B kilidini kubDelikıraktı
+[   0.130] C4 B kilidini aldı
+[   0.130] C4 TÜKETİM B değer=30 doluluk=0/5
+[   0.130] C4 B kilidini kubDelikıraktı
+[   0.130] P3 B kilidini aldı
+[   0.130] P3 ÜRETİM B değer=31 doluluk=1/5
+[   0.130] P3 B kilidini kubDelikıraktı
+[   0.130] C2 B kilidini aldı
+[   0.130] C2 TÜKETİM B değer=31 doluluk=0/5
+[   0.130] C2 B kilidini kubDelikıraktı
+[   0.131] P1 A kilidini aldı
+[   0.131] P1 ÜRETİM A değer=32 doluluk=1/5
+[   0.131] P1 A kilidini kubDelikıraktı
+[   0.131] C3 A kilidini aldı
+[   0.131] C3 TÜKETİM A değer=32 doluluk=0/5
+[   0.131] C3 A kilidini kubDelikıraktı
+[   0.144] C5 A kilidini aldı
+[   0.145] C5 A kilidini kubDelikıraktı
+[   0.145] C5 BEKLEME boş A
+[   0.145] P1 A kilidini aldı
+[   0.145] P1 ÜRETİM A değer=33 doluluk=1/5
+[   0.145] P1 A kilidini kubDelikıraktı
+[   0.145] C5 A kilidini aldı
+[   0.145] C5 TÜKETİM A değer=33 doluluk=0/5
+[   0.145] C5 A kilidini kubDelikıraktı
+[   0.145] P2 A kilidini aldı
+[   0.145] P2 ÜRETİM A değer=34 doluluk=1/5
+[   0.145] P2 A kilidini kubDelikıraktı
+[   0.145] C4 B kilidini aldı
+[   0.145] C4 B kilidini kubDelikıraktı
+[   0.145] C4 BEKLEME boş B
+[   0.146] C1 A kilidini aldı
+[   0.146] C1 TÜKETİM A değer=34 doluluk=0/5
+[   0.146] C1 A kilidini kubDelikıraktı
+[   0.146] P3 B kilidini aldı
+[   0.146] P3 ÜRETİM B değer=35 doluluk=1/5
+[   0.146] P3 B kilidini kubDelikıraktı
+[   0.146] C3 A kilidini aldı
+[   0.146] C3 A kilidini kubDelikıraktı
+[   0.146] C3 BEKLEME boş A
+[   0.146] P4 B kilidini aldı
+[   0.146] P4 ÜRETİM B değer=36 doluluk=2/5
+[   0.146] P4 B kilidini kubDelikıraktı
+[   0.146] C4 B kilidini aldı
+[   0.146] C4 TÜKETİM B değer=35 doluluk=1/5
+[   0.146] C4 B kilidini kubDelikıraktı
+[   0.146] C2 B kilidini aldı
+[   0.146] C2 TÜKETİM B değer=36 doluluk=0/5
+[   0.147] C2 B kilidini kubDelikıraktı
+[   0.159] P4 B kilidini aldı
+[   0.159] P4 ÜRETİM B değer=37 doluluk=1/5
+[   0.159] P4 B kilidini kubDelikıraktı
+[   0.160] P3 B kilidini aldı
+[   0.160] P3 ÜRETİM B değer=38 doluluk=2/5
+[   0.160] P3 B kilidini kubDelikıraktı
+[   0.160] P2 A kilidini aldı
+[   0.160] P2 ÜRETİM A değer=39 doluluk=1/5
+[   0.160] P2 A kilidini kubDelikıraktı
+[   0.160] C3 A kilidini aldı
+[   0.160] C3 TÜKETİM A değer=39 doluluk=0/5
+[   0.160] C3 A kilidini kubDelikıraktı
+[   0.160] P1 A kilidini aldı
+[   0.160] P1 ÜRETİM A değer=40 doluluk=1/5
+[   0.160] P1 A kilidini kubDelikıraktı
+[   0.160] C4 B kilidini aldı
+[   0.161] C4 TÜKETİM B değer=37 doluluk=1/5
+[   0.161] C4 B kilidini kubDelikıraktı
+[   0.161] C5 A kilidini aldı
+[   0.161] C5 TÜKETİM A değer=40 doluluk=0/5
+[   0.161] C5 A kilidini kubDelikıraktı
+[   0.161] C1 A kilidini aldı
+[   0.161] C1 A kilidini kubDelikıraktı
+[   0.161] C1 BEKLEME boş A
+[   0.161] C2 B kilidini aldı
+[   0.161] C2 TÜKETİM B değer=38 doluluk=0/5
+[   0.161] C2 B kilidini kubDelikıraktı
+[   0.175] C2 B kilidini aldı
+[   0.175] C2 B kilidini kubDelikıraktı
+[   0.175] C2 BEKLEME boş B
+[   0.175] C5 A kilidini aldı
+[   0.175] C5 A kilidini kubDelikıraktı
+[   0.175] C5 BEKLEME boş A
+[   0.175] P4 B kilidini aldı
+[   0.175] P4 ÜRETİM B değer=41 doluluk=1/5
+[   0.176] P4 B kilidini kubDelikıraktı
+[   0.176] C3 A kilidini aldı
+[   0.176] C3 A kilidini kubDelikıraktı
+[   0.176] C3 BEKLEME boş A
+[   0.176] P2 A kilidini aldı
+[   0.176] P2 ÜRETİM A değer=42 doluluk=1/5
+[   0.176] P2 A kilidini kubDelikıraktı
+[   0.176] C3 A kilidini aldı
+[   0.176] C3 TÜKETİM A değer=42 doluluk=0/5
+[   0.176] C3 A kilidini kubDelikıraktı
+[   0.176] C2 B kilidini aldı
+[   0.176] C2 TÜKETİM B değer=41 doluluk=0/5
+[   0.176] C2 B kilidini kubDelikıraktı
+[   0.176] C4 B kilidini aldı
+[   0.176] C4 B kilidini kubDelikıraktı
+[   0.176] C4 BEKLEME boş B
+[   0.177] P3 B kilidini aldı
+[   0.177] P3 ÜRETİM B değer=43 doluluk=1/5
+[   0.177] P3 B kilidini kubDelikıraktı
+[   0.177] P1 A kilidini aldı
+[   0.177] P1 ÜRETİM A değer=44 doluluk=1/5
+[   0.177] P1 A kilidini kubDelikıraktı
+[   0.177] C5 A kilidini aldı
+[   0.177] C5 TÜKETİM A değer=44 doluluk=0/5
+[   0.177] C5 A kilidini kubDelikıraktı
+[   0.177] C4 B kilidini aldı
+[   0.177] C4 TÜKETİM B değer=43 doluluk=0/5
+[   0.177] C4 B kilidini kubDelikıraktı
+[   0.190] C2 B kilidini aldı
+[   0.190] C2 B kilidini kubDelikıraktı
+[   0.190] C2 BEKLEME boş B
+[   0.190] P1 A kilidini aldı
+[   0.190] P1 ÜRETİM A değer=45 doluluk=1/5
+[   0.190] P1 A kilidini kubDelikıraktı
+[   0.190] C5 A kilidini aldı
+[   0.191] C5 TÜKETİM A değer=45 doluluk=0/5
+[   0.191] C5 A kilidini kubDelikıraktı
+[   0.191] P3 B kilidini aldı
+[   0.191] P3 ÜRETİM B değer=46 doluluk=1/5
+[   0.191] P3 B kilidini kubDelikıraktı
+[   0.191] C2 B kilidini aldı
+[   0.191] C2 TÜKETİM B değer=46 doluluk=0/5
+[   0.191] C2 B kilidini kubDelikıraktı
+[   0.191] P2 A kilidini aldı
+[   0.191] P2 ÜRETİM A değer=47 doluluk=1/5
+[   0.191] P2 A kilidini kubDelikıraktı
+[   0.191] C1 A kilidini aldı
+[   0.191] C1 TÜKETİM A değer=47 doluluk=0/5
+[   0.191] C1 A kilidini kubDelikıraktı
+[   0.191] P4 B kilidini aldı
+[   0.192] P4 ÜRETİM B değer=48 doluluk=1/5
+[   0.192] P4 B kilidini kubDelikıraktı
+[   0.192] C4 B kilidini aldı
+[   0.192] C4 TÜKETİM B değer=48 doluluk=0/5
+[   0.192] C4 B kilidini kubDelikıraktı
+[   0.192] C3 A kilidini aldı
+[   0.192] C3 A kilidini kubDelikıraktı
+[   0.192] C3 BEKLEME boş A
+[   0.206] P2 A kilidini aldı
+[   0.206] P2 ÜRETİM A değer=49 doluluk=1/5
+[   0.206] P2 A kilidini kubDelikıraktı
+[   0.207] C3 A kilidini aldı
+[   0.207] C3 TÜKETİM A değer=49 doluluk=0/5
+[   0.207] C3 A kilidini kubDelikıraktı
+[   0.207] C2 B kilidini aldı
+[   0.207] C2 B kilidini kubDelikıraktı
+[   0.207] C2 BEKLEME boş B
+[   0.207] P4 B kilidini aldı
+[   0.207] P4 ÜRETİM B değer=50 doluluk=1/5
+[   0.207] P4 B kilidini kubDelikıraktı
+[   0.207] C2 B kilidini aldı
+[   0.207] C2 TÜKETİM B değer=50 doluluk=0/5
+[   0.207] C2 B kilidini kubDelikıraktı
+[   0.207] P1 A kilidini aldı
+[   0.207] P1 ÜRETİM A değer=51 doluluk=1/5
+[   0.207] P1 A kilidini kubDelikıraktı
+[   0.208] C1 A kilidini aldı
+[   0.208] C1 TÜKETİM A değer=51 doluluk=0/5
+[   0.208] C1 A kilidini kubDelikıraktı
+[   0.208] C5 A kilidini aldı
+[   0.208] C5 A kilidini kubDelikıraktı
+[   0.208] C5 BEKLEME boş A
+[   0.208] P3 B kilidini aldı
+[   0.208] P3 ÜRETİM B değer=52 doluluk=1/5
+[   0.208] P3 B kilidini kubDelikıraktı
+[   0.208] C4 B kilidini aldı
+[   0.208] C4 TÜKETİM B değer=52 doluluk=0/5
+[   0.208] C4 B kilidini kubDelikıraktı
+[   0.221] P2 A kilidini aldı
+[   0.221] P2 ÜRETİM A değer=53 doluluk=1/5
+[   0.222] P2 A kilidini kubDelikıraktı
+[   0.222] C5 A kilidini aldı
+[   0.222] C5 TÜKETİM A değer=53 doluluk=0/5
+[   0.222] C5 A kilidini kubDelikıraktı
+[   0.222] C2 B kilidini aldı
+[   0.222] C2 B kilidini kubDelikıraktı
+[   0.222] C2 BEKLEME boş B
+[   0.222] P3 B kilidini aldı
+[   0.222] P3 ÜRETİM B değer=54 doluluk=1/5
+[   0.222] P3 B kilidini kubDelikıraktı
+[   0.222] C2 B kilidini aldı
+[   0.222] C2 TÜKETİM B değer=54 doluluk=0/5
+[   0.223] C2 B kilidini kubDelikıraktı
+[   0.223] P4 B kilidini aldı
+[   0.223] P4 ÜRETİM B değer=55 doluluk=1/5
+[   0.223] P4 B kilidini kubDelikıraktı
+[   0.223] C4 B kilidini aldı
+[   0.223] C4 TÜKETİM B değer=55 doluluk=0/5
+[   0.223] C4 B kilidini kubDelikıraktı
+[   0.223] P1 A kilidini aldı
+[   0.223] P1 ÜRETİM A değer=56 doluluk=1/5
+[   0.223] P1 A kilidini kubDelikıraktı
+[   0.223] C1 A kilidini aldı
+[   0.223] C1 TÜKETİM A değer=56 doluluk=0/5
+[   0.223] C1 A kilidini kubDelikıraktı
+[   0.223] C3 A kilidini aldı
+[   0.223] C3 A kilidini kubDelikıraktı
+[   0.224] C3 BEKLEME boş A
+[   0.237] P1 A kilidini aldı
+[   0.237] P1 ÜRETİM A değer=57 doluluk=1/5
+[   0.237] P1 A kilidini kubDelikıraktı
+[   0.237] C3 A kilidini aldı
+[   0.237] C3 TÜKETİM A değer=57 doluluk=0/5
+[   0.237] C3 A kilidini kubDelikıraktı
+[   0.237] C2 B kilidini aldı
+[   0.237] C2 B kilidini kubDelikıraktı
+[   0.237] C2 BEKLEME boş B
+[   0.237] P4 B kilidini aldı
+[   0.237] P4 ÜRETİM B değer=58 doluluk=1/5
+[   0.237] P4 B kilidini kubDelikıraktı
+[   0.238] C2 B kilidini aldı
+[   0.238] C2 TÜKETİM B değer=58 doluluk=0/5
+[   0.238] C2 B kilidini kubDelikıraktı
+[   0.238] C4 B kilidini aldı
+[   0.238] C4 B kilidini kubDelikıraktı
+[   0.238] C4 BEKLEME boş B
+[   0.238] P2 A kilidini aldı
+[   0.238] P2 ÜRETİM A değer=59 doluluk=1/5
+[   0.238] P2 A kilidini kubDelikıraktı
+[   0.238] C5 A kilidini aldı
+[   0.238] C5 TÜKETİM A değer=59 doluluk=0/5
+[   0.238] C5 A kilidini kubDelikıraktı
+[   0.238] P3 B kilidini aldı
+[   0.238] P3 ÜRETİM B değer=60 doluluk=1/5
+[   0.238] P3 B kilidini kubDelikıraktı
+[   0.239] C4 B kilidini aldı
+[   0.239] C4 TÜKETİM B değer=60 doluluk=0/5
+[   0.239] C4 B kilidini kubDelikıraktı
+[   0.239] C1 A kilidini aldı
+[   0.239] C1 A kilidini kubDelikıraktı
+[   0.239] C1 BEKLEME boş A
+[   0.252] C5 A kilidini aldı
+[   0.252] C5 A kilidini kubDelikıraktı
+[   0.252] C5 BEKLEME boş A
+[   0.252] P3 B kilidini aldı
+[   0.252] P3 ÜRETİM B değer=61 doluluk=1/5
+[   0.252] P3 B kilidini kubDelikıraktı
+[   0.252] C2 B kilidini aldı
+[   0.253] C2 TÜKETİM B değer=61 doluluk=0/5
+[   0.253] C2 B kilidini kubDelikıraktı
+[   0.253] P2 A kilidini aldı
+[   0.253] P2 ÜRETİM A değer=62 doluluk=1/5
+[   0.253] P2 A kilidini kubDelikıraktı
+[   0.253] C5 A kilidini aldı
+[   0.253] C5 TÜKETİM A değer=62 doluluk=0/5
+[   0.253] C5 A kilidini kubDelikıraktı
+[   0.253] C4 B kilidini aldı
+[   0.253] C4 B kilidini kubDelikıraktı
+[   0.253] C4 BEKLEME boş B
+[   0.253] P1 A kilidini aldı
+[   0.253] P1 ÜRETİM A değer=63 doluluk=1/5
+[   0.253] P1 A kilidini kubDelikıraktı
+[   0.253] C1 A kilidini aldı
+[   0.253] C1 TÜKETİM A değer=63 doluluk=0/5
+[   0.253] C1 A kilidini kubDelikıraktı
+[   0.254] C3 A kilidini aldı
+[   0.254] C3 A kilidini kubDelikıraktı
+[   0.254] C3 BEKLEME boş A
+[   0.254] P4 B kilidini aldı
+[   0.254] P4 ÜRETİM B değer=64 doluluk=1/5
+[   0.254] P4 B kilidini kubDelikıraktı
+[   0.254] C4 B kilidini aldı
+[   0.254] C4 TÜKETİM B değer=64 doluluk=0/5
+[   0.254] C4 B kilidini kubDelikıraktı
+[   0.267] P4 B kilidini aldı
+[   0.267] P4 ÜRETİM B değer=65 doluluk=1/5
+[   0.267] P4 B kilidini kubDelikıraktı
+[   0.268] C4 B kilidini aldı
+[   0.268] C4 TÜKETİM B değer=65 doluluk=0/5
+[   0.268] C4 B kilidini kubDelikıraktı
+[   0.268] C1 A kilidini aldı
+[   0.268] C1 A kilidini kubDelikıraktı
+[   0.268] C1 BEKLEME boş A
+[   0.268] C5 A kilidini aldı
+[   0.268] C5 A kilidini kubDelikıraktı
+[   0.268] C5 BEKLEME boş A
+[   0.268] P3 B kilidini aldı
+[   0.268] P3 ÜRETİM B değer=66 doluluk=1/5
+[   0.268] P3 B kilidini kubDelikıraktı
+[   0.269] C2 B kilidini aldı
+[   0.269] C2 TÜKETİM B değer=66 doluluk=0/5
+[   0.269] C2 B kilidini kubDelikıraktı
+[   0.269] P2 A kilidini aldı
+[   0.269] P2 ÜRETİM A değer=67 doluluk=1/5
+[   0.269] P2 A kilidini kubDelikıraktı
+[   0.269] C5 A kilidini aldı
+[   0.269] C5 TÜKETİM A değer=67 doluluk=0/5
+[   0.269] C5 A kilidini kubDelikıraktı
+[   0.269] P1 A kilidini aldı
+[   0.269] P1 ÜRETİM A değer=68 doluluk=1/5
+[   0.269] P1 A kilidini kubDelikıraktı
+[   0.269] C3 A kilidini aldı
+[   0.269] C3 TÜKETİM A değer=68 doluluk=0/5
+[   0.269] C3 A kilidini kubDelikıraktı
+[   0.283] C3 A kilidini aldı
+[   0.283] C3 A kilidini kubDelikıraktı
+[   0.283] C3 BEKLEME boş A
+[   0.284] C5 A kilidini aldı
+[   0.284] C5 A kilidini kubDelikıraktı
+[   0.284] C5 BEKLEME boş A
+[   0.284] P2 A kilidini aldı
+[   0.284] P2 ÜRETİM A değer=69 doluluk=1/5
+[   0.284] P2 A kilidini kubDelikıraktı
+[   0.284] C5 A kilidini aldı
+[   0.284] C5 TÜKETİM A değer=69 doluluk=0/5
+[   0.284] C5 A kilidini kubDelikıraktı
+[   0.284] P4 B kilidini aldı
+[   0.284] P4 ÜRETİM B değer=70 doluluk=1/5
+[   0.284] P4 B kilidini kubDelikıraktı
+[   0.284] P1 A kilidini aldı
+[   0.284] P1 ÜRETİM A değer=71 doluluk=1/5
+[   0.284] P1 A kilidini kubDelikıraktı
+[   0.284] C1 A kilidini aldı
+[   0.285] C1 TÜKETİM A değer=71 doluluk=0/5
+[   0.285] C1 A kilidini kubDelikıraktı
+[   0.285] C4 B kilidini aldı
+[   0.285] C4 TÜKETİM B değer=70 doluluk=0/5
+[   0.285] C4 B kilidini kubDelikıraktı
+[   0.285] C2 B kilidini aldı
+[   0.285] C2 B kilidini kubDelikıraktı
+[   0.285] C2 BEKLEME boş B
+[   0.285] P3 B kilidini aldı
+[   0.285] P3 ÜRETİM B değer=72 doluluk=1/5
+[   0.285] P3 B kilidini kubDelikıraktı
+[   0.285] C2 B kilidini aldı
+[   0.285] C2 TÜKETİM B değer=72 doluluk=0/5
+[   0.285] C2 B kilidini kubDelikıraktı
+[   0.298] C4 B kilidini aldı
+[   0.298] C4 B kilidini kubDelikıraktı
+[   0.298] C4 BEKLEME boş B
+[   0.299] P3 B kilidini aldı
+[   0.299] P3 ÜRETİM B değer=73 doluluk=1/5
+[   0.299] P3 B kilidini kubDelikıraktı
+[   0.299] C4 B kilidini aldı
+[   0.299] C4 TÜKETİM B değer=73 doluluk=0/5
+[   0.299] C4 B kilidini kubDelikıraktı
+[   0.299] P2 A kilidini aldı
+[   0.299] P2 ÜRETİM A değer=74 doluluk=1/5
+[   0.299] P2 A kilidini kubDelikıraktı
+[   0.300] P4 B kilidini aldı
+[   0.300] P4 ÜRETİM B değer=75 doluluk=1/5
+[   0.300] P4 B kilidini kubDelikıraktı
+[   0.300] C3 A kilidini aldı
+[   0.300] C3 TÜKETİM A değer=74 doluluk=0/5
+[   0.300] C3 A kilidini kubDelikıraktı
+[   0.300] C5 A kilidini aldı
+[   0.300] C5 A kilidini kubDelikıraktı
+[   0.300] C5 BEKLEME boş A
+[   0.300] C1 A kilidini aldı
+[   0.300] C1 A kilidini kubDelikıraktı
+[   0.300] C1 BEKLEME boş A
+[   0.300] P1 A kilidini aldı
+[   0.300] P1 ÜRETİM A değer=76 doluluk=1/5
+[   0.300] P1 A kilidini kubDelikıraktı
+[   0.300] C1 A kilidini aldı
+[   0.301] C1 TÜKETİM A değer=76 doluluk=0/5
+[   0.301] C1 A kilidini kubDelikıraktı
+[   0.301] C2 B kilidini aldı
+[   0.301] C2 TÜKETİM B değer=75 doluluk=0/5
+[   0.301] C2 B kilidini kubDelikıraktı
+[   0.314] C4 B kilidini aldı
+[   0.314] C4 B kilidini kubDelikıraktı
+[   0.314] C4 BEKLEME boş B
+[   0.314] C2 B kilidini aldı
+[   0.314] C2 B kilidini kubDelikıraktı
+[   0.314] C2 BEKLEME boş B
+[   0.314] P1 A kilidini aldı
+[   0.314] P1 ÜRETİM A değer=77 doluluk=1/5
+[   0.314] P1 A kilidini kubDelikıraktı
+[   0.314] C3 A kilidini aldı
+[   0.314] C3 TÜKETİM A değer=77 doluluk=0/5
+[   0.314] C3 A kilidini kubDelikıraktı
+[   0.314] P3 B kilidini aldı
+[   0.314] P3 ÜRETİM B değer=78 doluluk=1/5
+[   0.314] P3 B kilidini kubDelikıraktı
+[   0.315] C2 B kilidini aldı
+[   0.315] C2 TÜKETİM B değer=78 doluluk=0/5
+[   0.315] C2 B kilidini kubDelikıraktı
+[   0.315] P2 A kilidini aldı
+[   0.315] P2 ÜRETİM A değer=79 doluluk=1/5
+[   0.315] P2 A kilidini kubDelikıraktı
+[   0.315] C5 A kilidini aldı
+[   0.315] C5 TÜKETİM A değer=79 doluluk=0/5
+[   0.315] C5 A kilidini kubDelikıraktı
+[   0.315] C1 A kilidini aldı
+[   0.315] C1 A kilidini kubDelikıraktı
+[   0.315] C1 BEKLEME boş A
+[   0.315] P4 B kilidini aldı
+[   0.315] P4 ÜRETİM B değer=80 doluluk=1/5
+[   0.316] P4 B kilidini kubDelikıraktı
+[   0.316] C4 B kilidini aldı
+[   0.316] C4 TÜKETİM B değer=80 doluluk=0/5
+[   0.316] C4 B kilidini kubDelikıraktı
+[   0.329] C3 A kilidini aldı
+[   0.329] C3 A kilidini kubDelikıraktı
+[   0.329] C3 BEKLEME boş A
+[   0.329] C5 A kilidini aldı
+[   0.329] C5 A kilidini kubDelikıraktı
+[   0.329] C5 BEKLEME boş A
+[   0.329] C4 B kilidini aldı
+[   0.329] C4 B kilidini kubDelikıraktı
+[   0.330] C4 BEKLEME boş B
+[   0.330] C2 B kilidini aldı
+[   0.330] C2 B kilidini kubDelikıraktı
+[   0.330] C2 BEKLEME boş B
+[   0.330] P4 B kilidini aldı
+[   0.330] P4 ÜRETİM B değer=81 doluluk=1/5
+[   0.330] P4 B kilidini kubDelikıraktı
+[   0.330] C2 B kilidini aldı
+[   0.330] C2 TÜKETİM B değer=81 doluluk=0/5
+[   0.330] C2 B kilidini kubDelikıraktı
+[   0.330] P2 A kilidini aldı
+[   0.330] P2 ÜRETİM A değer=82 doluluk=1/5
+[   0.330] P2 A kilidini kubDelikıraktı
+[   0.330] P1 A kilidini aldı
+[   0.330] P1 ÜRETİM A değer=83 doluluk=2/5
+[   0.330] P1 A kilidini kubDelikıraktı
+[   0.330] P3 B kilidini aldı
+[   0.331] P3 ÜRETİM B değer=84 doluluk=1/5
+[   0.331] P3 B kilidini kubDelikıraktı
+[   0.331] C4 B kilidini aldı
+[   0.331] C4 TÜKETİM B değer=84 doluluk=0/5
+[   0.331] C4 B kilidini kubDelikıraktı
+[   0.331] C5 A kilidini aldı
+[   0.331] C5 TÜKETİM A değer=82 doluluk=1/5
+[   0.331] C5 A kilidini kubDelikıraktı
+[   0.331] C1 A kilidini aldı
+[   0.331] C1 TÜKETİM A değer=83 doluluk=0/5
+[   0.331] C1 A kilidini kubDelikıraktı
+[   0.345] C1 A kilidini aldı
+[   0.345] C1 A kilidini kubDelikıraktı
+[   0.345] C1 BEKLEME boş A
+[   0.345] P2 A kilidini aldı
+[   0.345] P2 ÜRETİM A değer=85 doluluk=1/5
+[   0.345] P2 A kilidini kubDelikıraktı
+[   0.345] C5 A kilidini aldı
+[   0.345] C5 TÜKETİM A değer=85 doluluk=0/5
+[   0.345] C5 A kilidini kubDelikıraktı
+[   0.345] C4 B kilidini aldı
+[   0.346] C4 B kilidini kubDelikıraktı
+[   0.346] C4 BEKLEME boş B
+[   0.346] P4 B kilidini aldı
+[   0.346] P4 ÜRETİM B değer=86 doluluk=1/5
+[   0.346] P4 B kilidini kubDelikıraktı
+[   0.346] C4 B kilidini aldı
+[   0.346] C4 TÜKETİM B değer=86 doluluk=0/5
+[   0.346] C4 B kilidini kubDelikıraktı
+[   0.346] P1 A kilidini aldı
+[   0.346] P1 ÜRETİM A değer=87 doluluk=1/5
+[   0.346] P1 A kilidini kubDelikıraktı
+[   0.346] C1 A kilidini aldı
+[   0.346] C1 TÜKETİM A değer=87 doluluk=0/5
+[   0.346] C1 A kilidini kubDelikıraktı
+[   0.346] P3 B kilidini aldı
+[   0.346] P3 ÜRETİM B değer=88 doluluk=1/5
+[   0.346] P3 B kilidini kubDelikıraktı
+[   0.347] C2 B kilidini aldı
+[   0.347] C2 TÜKETİM B değer=88 doluluk=0/5
+[   0.347] C2 B kilidini kubDelikıraktı
+[   0.360] C2 B kilidini aldı
+[   0.360] C2 B kilidini kubDelikıraktı
+[   0.360] C2 BEKLEME boş B
+[   0.360] P1 A kilidini aldı
+[   0.360] P1 ÜRETİM A değer=89 doluluk=1/5
+[   0.361] P1 A kilidini kubDelikıraktı
+[   0.361] P3 B kilidini aldı
+[   0.361] P3 ÜRETİM B değer=90 doluluk=1/5
+[   0.361] P3 B kilidini kubDelikıraktı
+[   0.361] C2 B kilidini aldı
+[   0.361] C2 TÜKETİM B değer=90 doluluk=0/5
+[   0.361] C2 B kilidini kubDelikıraktı
+[   0.361] P2 A kilidini aldı
+[   0.361] P2 ÜRETİM A değer=91 doluluk=2/5
+[   0.361] P2 A kilidini kubDelikıraktı
+[   0.361] C3 A kilidini aldı
+[   0.361] C3 TÜKETİM A değer=89 doluluk=1/5
+[   0.361] C3 A kilidini kubDelikıraktı
+[   0.361] C5 A kilidini aldı
+[   0.362] C5 TÜKETİM A değer=91 doluluk=0/5
+[   0.362] C5 A kilidini kubDelikıraktı
+[   0.362] P4 B kilidini aldı
+[   0.362] P4 ÜRETİM B değer=92 doluluk=1/5
+[   0.362] P4 B kilidini kubDelikıraktı
+[   0.362] C1 A kilidini aldı
+[   0.362] C1 A kilidini kubDelikıraktı
+[   0.362] C1 BEKLEME boş A
+[   0.362] C4 B kilidini aldı
+[   0.362] C4 TÜKETİM B değer=92 doluluk=0/5
+[   0.362] C4 B kilidini kubDelikıraktı
+[   0.375] C3 A kilidini aldı
+[   0.376] C3 A kilidini kubDelikıraktı
+[   0.376] C3 BEKLEME boş A
+[   0.376] P4 B kilidini aldı
+[   0.376] P4 ÜRETİM B değer=93 doluluk=1/5
+[   0.376] P4 B kilidini kubDelikıraktı
+[   0.376] C4 B kilidini aldı
+[   0.376] C4 TÜKETİM B değer=93 doluluk=0/5
+[   0.376] C4 B kilidini kubDelikıraktı
+[   0.376] C5 A kilidini aldı
+[   0.377] C5 A kilidini kubDelikıraktı
+[   0.377] C5 BEKLEME boş A
+[   0.377] P1 A kilidini aldı
+[   0.377] P1 ÜRETİM A değer=94 doluluk=1/5
+[   0.377] P1 A kilidini kubDelikıraktı
+[   0.377] C5 A kilidini aldı
+[   0.377] C5 TÜKETİM A değer=94 doluluk=0/5
+[   0.377] C5 A kilidini kubDelikıraktı
+[   0.377] C2 B kilidini aldı
+[   0.377] C2 B kilidini kubDelikıraktı
+[   0.377] C2 BEKLEME boş B
+[   0.377] P3 B kilidini aldı
+[   0.377] P3 ÜRETİM B değer=95 doluluk=1/5
+[   0.377] P3 B kilidini kubDelikıraktı
+[   0.377] P2 A kilidini aldı
+[   0.377] P2 ÜRETİM A değer=96 doluluk=1/5
+[   0.378] P2 A kilidini kubDelikıraktı
+[   0.378] C3 A kilidini aldı
+[   0.378] C3 TÜKETİM A değer=96 doluluk=0/5
+[   0.378] C3 A kilidini kubDelikıraktı
+[   0.378] C2 B kilidini aldı
+[   0.378] C2 TÜKETİM B değer=95 doluluk=0/5
+[   0.378] C2 B kilidini kubDelikıraktı
+[   0.391] C2 B kilidini aldı
+[   0.391] C2 B kilidini kubDelikıraktı
+[   0.391] C2 BEKLEME boş B
+[   0.391] P2 A kilidini aldı
+[   0.391] P2 ÜRETİM A değer=97 doluluk=1/5
+[   0.391] P2 A kilidini kubDelikıraktı
+[   0.391] C3 A kilidini aldı
+[   0.391] C3 TÜKETİM A değer=97 doluluk=0/5
+[   0.391] C3 A kilidini kubDelikıraktı
+[   0.391] P3 B kilidini aldı
+[   0.391] P3 ÜRETİM B değer=98 doluluk=1/5
+[   0.391] P3 B kilidini kubDelikıraktı
+[   0.391] C2 B kilidini aldı
+[   0.392] C2 TÜKETİM B değer=98 doluluk=0/5
+[   0.392] C2 B kilidini kubDelikıraktı
+[   0.392] C5 A kilidini aldı
+[   0.392] C5 A kilidini kubDelikıraktı
+[   0.392] C5 BEKLEME boş A
+[   0.392] C4 B kilidini aldı
+[   0.392] C4 B kilidini kubDelikıraktı
+[   0.392] C4 BEKLEME boş B
+[   0.392] P1 A kilidini aldı
+[   0.392] P1 ÜRETİM A değer=99 doluluk=1/5
+[   0.392] P1 A kilidini kubDelikıraktı
+[   0.392] C5 A kilidini aldı
+[   0.392] C5 TÜKETİM A değer=99 doluluk=0/5
+[   0.392] C5 A kilidini kubDelikıraktı
+[   0.392] P4 B kilidini aldı
+[   0.392] P4 ÜRETİM B değer=100 doluluk=1/5
+[   0.392] P4 B kilidini kubDelikıraktı
+[   0.393] C4 B kilidini aldı
+[   0.393] C4 TÜKETİM B değer=100 doluluk=0/5
+[   0.393] C4 B kilidini kubDelikıraktı
+[   0.406] C4 B kilidini aldı
+[   0.406] C4 B kilidini kubDelikıraktı
+[   0.406] C4 BEKLEME boş B
+[   0.406] P4 B kilidini aldı
+[   0.407] P4 ÜRETİM B değer=101 doluluk=1/5
+[   0.407] P4 B kilidini kubDelikıraktı
+[   0.407] C4 B kilidini aldı
+[   0.407] C4 TÜKETİM B değer=101 doluluk=0/5
+[   0.407] C4 B kilidini kubDelikıraktı
+[   0.407] P1 A kilidini aldı
+[   0.407] P1 ÜRETİM A değer=102 doluluk=1/5
+[   0.407] P1 A kilidini kubDelikıraktı
+[   0.407] P2 A kilidini aldı
+[   0.407] P2 ÜRETİM A değer=103 doluluk=2/5
+[   0.407] P2 A kilidini kubDelikıraktı
+[   0.408] C1 A kilidini aldı
+[   0.408] C1 TÜKETİM A değer=102 doluluk=1/5
+[   0.408] C1 A kilidini kubDelikıraktı
+[   0.408] P3 B kilidini aldı
+[   0.408] P3 ÜRETİM B değer=104 doluluk=1/5
+[   0.408] P3 B kilidini kubDelikıraktı
+[   0.408] C2 B kilidini aldı
+[   0.408] C2 TÜKETİM B değer=104 doluluk=0/5
+[   0.408] C2 B kilidini kubDelikıraktı
+[   0.408] C5 A kilidini aldı
+[   0.408] C5 TÜKETİM A değer=103 doluluk=0/5
+[   0.408] C5 A kilidini kubDelikıraktı
+[   0.408] C3 A kilidini aldı
+[   0.408] C3 A kilidini kubDelikıraktı
+[   0.408] C3 BEKLEME boş A
+[   0.422] C5 A kilidini aldı
+[   0.422] C5 A kilidini kubDelikıraktı
+[   0.423] C5 BEKLEME boş A
+[   0.423] C4 B kilidini aldı
+[   0.423] C4 B kilidini kubDelikıraktı
+[   0.423] C4 BEKLEME boş B
+[   0.423] P2 A kilidini aldı
+[   0.423] P2 ÜRETİM A değer=105 doluluk=1/5
+[   0.423] P2 A kilidini kubDelikıraktı
+[   0.423] P1 A kilidini aldı
+[   0.423] P1 ÜRETİM A değer=106 doluluk=2/5
+[   0.423] P1 A kilidini kubDelikıraktı
+[   0.424] C3 A kilidini aldı
+[   0.424] C3 TÜKETİM A değer=105 doluluk=1/5
+[   0.424] C3 A kilidini kubDelikıraktı
+[   0.424] C2 B kilidini aldı
+[   0.424] C2 B kilidini kubDelikıraktı
+[   0.424] C2 BEKLEME boş B
+[   0.424] P3 B kilidini aldı
+[   0.424] P3 ÜRETİM B değer=107 doluluk=1/5
+[   0.424] P3 B kilidini kubDelikıraktı
+[   0.424] C2 B kilidini aldı
+[   0.424] C2 TÜKETİM B değer=107 doluluk=0/5
+[   0.424] C2 B kilidini kubDelikıraktı
+[   0.424] C5 A kilidini aldı
+[   0.424] C5 TÜKETİM A değer=106 doluluk=0/5
+[   0.424] C5 A kilidini kubDelikıraktı
+[   0.424] C1 A kilidini aldı
+[   0.424] C1 A kilidini kubDelikıraktı
+[   0.425] C1 BEKLEME boş A
+[   0.425] P4 B kilidini aldı
+[   0.425] P4 ÜRETİM B değer=108 doluluk=1/5
+[   0.425] P4 B kilidini kubDelikıraktı
+[   0.425] C4 B kilidini aldı
+[   0.425] C4 TÜKETİM B değer=108 doluluk=0/5
+[   0.425] C4 B kilidini kubDelikıraktı
+[   0.437] C5 A kilidini aldı
+[   0.437] C5 A kilidini kubDelikıraktı
+[   0.438] C5 BEKLEME boş A
+[   0.438] C4 B kilidini aldı
+[   0.438] C4 B kilidini kubDelikıraktı
+[   0.438] C4 BEKLEME boş B
+[   0.438] P4 B kilidini aldı
+[   0.438] P4 ÜRETİM B değer=109 doluluk=1/5
+[   0.438] P4 B kilidini kubDelikıraktı
+[   0.438] P1 A kilidini aldı
+[   0.438] P1 ÜRETİM A değer=110 doluluk=1/5
+[   0.438] P1 A kilidini kubDelikıraktı
+[   0.439] P2 A kilidini aldı
+[   0.439] P2 ÜRETİM A değer=111 doluluk=2/5
+[   0.439] P2 A kilidini kubDelikıraktı
+[   0.439] C1 A kilidini aldı
+[   0.439] C1 TÜKETİM A değer=110 doluluk=1/5
+[   0.439] C1 A kilidini kubDelikıraktı
+[   0.439] P3 B kilidini aldı
+[   0.439] P3 ÜRETİM B değer=112 doluluk=2/5
+[   0.439] P3 B kilidini kubDelikıraktı
+[   0.439] C2 B kilidini aldı
+[   0.439] C2 TÜKETİM B değer=109 doluluk=1/5
+[   0.439] C2 B kilidini kubDelikıraktı
+[   0.439] C4 B kilidini aldı
+[   0.440] C4 TÜKETİM B değer=112 doluluk=0/5
+[   0.440] C4 B kilidini kubDelikıraktı
+[   0.440] C5 A kilidini aldı
+[   0.440] C5 TÜKETİM A değer=111 doluluk=0/5
+[   0.440] C5 A kilidini kubDelikıraktı
+[   0.440] C3 A kilidini aldı
+[   0.440] C3 A kilidini kubDelikıraktı
+[   0.440] C3 BEKLEME boş A
+[   0.453] C5 A kilidini aldı
+[   0.453] C5 A kilidini kubDelikıraktı
+[   0.453] C5 BEKLEME boş A
+[   0.454] P2 A kilidini aldı
+[   0.454] P2 ÜRETİM A değer=113 doluluk=1/5
+[   0.454] P2 A kilidini kubDelikıraktı
+[   0.454] C5 A kilidini aldı
+[   0.454] C5 TÜKETİM A değer=113 doluluk=0/5
+[   0.454] C5 A kilidini kubDelikıraktı
+[   0.454] C4 B kilidini aldı
+[   0.454] C4 B kilidini kubDelikıraktı
+[   0.454] C4 BEKLEME boş B
+[   0.454] C2 B kilidini aldı
+[   0.454] C2 B kilidini kubDelikıraktı
+[   0.454] C2 BEKLEME boş B
+[   0.454] P3 B kilidini aldı
+[   0.454] P3 ÜRETİM B değer=114 doluluk=1/5
+[   0.455] P3 B kilidini kubDelikıraktı
+[   0.455] P4 B kilidini aldı
+[   0.455] P4 ÜRETİM B değer=115 doluluk=2/5
+[   0.455] P4 B kilidini kubDelikıraktı
+[   0.455] P1 A kilidini aldı
+[   0.455] P1 ÜRETİM A değer=116 doluluk=1/5
+[   0.455] P1 A kilidini kubDelikıraktı
+[   0.455] C3 A kilidini aldı
+[   0.455] C3 TÜKETİM A değer=116 doluluk=0/5
+[   0.455] C3 A kilidini kubDelikıraktı
+[   0.455] C4 B kilidini aldı
+[   0.455] C4 TÜKETİM B değer=114 doluluk=1/5
+[   0.455] C4 B kilidini kubDelikıraktı
+[   0.455] C1 A kilidini aldı
+[   0.455] C1 A kilidini kubDelikıraktı
+[   0.456] C1 BEKLEME boş A
+[   0.456] C2 B kilidini aldı
+[   0.456] C2 TÜKETİM B değer=115 doluluk=0/5
+[   0.456] C2 B kilidini kubDelikıraktı
+[   0.469] P4 B kilidini aldı
+[   0.469] P4 ÜRETİM B değer=117 doluluk=1/5
+[   0.469] P4 B kilidini kubDelikıraktı
+[   0.470] P3 B kilidini aldı
+[   0.470] P3 ÜRETİM B değer=118 doluluk=2/5
+[   0.470] P3 B kilidini kubDelikıraktı
+[   0.470] C5 A kilidini aldı
+[   0.470] C5 A kilidini kubDelikıraktı
+[   0.470] C5 BEKLEME boş A
+[   0.470] P2 A kilidini aldı
+[   0.470] P2 ÜRETİM A değer=119 doluluk=1/5
+[   0.470] P2 A kilidini kubDelikıraktı
+[   0.470] C5 A kilidini aldı
+[   0.470] C5 TÜKETİM A değer=119 doluluk=0/5
+[   0.470] C5 A kilidini kubDelikıraktı
+[   0.470] C4 B kilidini aldı
+[   0.470] C4 TÜKETİM B değer=117 doluluk=1/5
+[   0.470] C4 B kilidini kubDelikıraktı
+[   0.471] C2 B kilidini aldı
+[   0.471] C2 TÜKETİM B değer=118 doluluk=0/5
+[   0.471] C2 B kilidini kubDelikıraktı
+[   0.471] P1 A kilidini aldı
+[   0.471] P1 ÜRETİM A değer=120 doluluk=1/5
+[   0.471] P1 A kilidini kubDelikıraktı
+[   0.471] C3 A kilidini aldı
+[   0.471] C3 TÜKETİM A değer=120 doluluk=0/5
+[   0.471] C3 A kilidini kubDelikıraktı
+[   0.485] C4 B kilidini aldı
+[   0.485] C4 B kilidini kubDelikıraktı
+[   0.485] C4 BEKLEME boş B
+[   0.485] P3 B kilidini aldı
+[   0.485] P3 ÜRETİM B değer=121 doluluk=1/5
+[   0.485] P3 B kilidini kubDelikıraktı
+[   0.485] C4 B kilidini aldı
+[   0.485] C4 TÜKETİM B değer=121 doluluk=0/5
+[   0.485] C4 B kilidini kubDelikıraktı
+[   0.485] C2 B kilidini aldı
+[   0.486] C2 B kilidini kubDelikıraktı
+[   0.486] C2 BEKLEME boş B
+[   0.486] P2 A kilidini aldı
+[   0.486] P2 ÜRETİM A değer=122 doluluk=1/5
+[   0.486] P2 A kilidini kubDelikıraktı
+[   0.486] C1 A kilidini aldı
+[   0.486] C1 TÜKETİM A değer=122 doluluk=0/5
+[   0.486] C1 A kilidini kubDelikıraktı
+[   0.486] P4 B kilidini aldı
+[   0.486] P4 ÜRETİM B değer=123 doluluk=1/5
+[   0.486] P4 B kilidini kubDelikıraktı
+[   0.486] C2 B kilidini aldı
+[   0.486] C2 TÜKETİM B değer=123 doluluk=0/5
+[   0.486] C2 B kilidini kubDelikıraktı
+[   0.486] C5 A kilidini aldı
+[   0.486] C5 A kilidini kubDelikıraktı
+[   0.486] C5 BEKLEME boş A
+[   0.487] C3 A kilidini aldı
+[   0.487] C3 A kilidini kubDelikıraktı
+[   0.487] C3 BEKLEME boş A
+[   0.487] P1 A kilidini aldı
+[   0.487] P1 ÜRETİM A değer=124 doluluk=1/5
+[   0.487] P1 A kilidini kubDelikıraktı
+[   0.487] C5 A kilidini aldı
+[   0.487] C5 TÜKETİM A değer=124 doluluk=0/5
+[   0.487] C5 A kilidini kubDelikıraktı
+[   0.501] C4 B kilidini aldı
+[   0.501] C4 B kilidini kubDelikıraktı
+[   0.501] C4 BEKLEME boş B
+[   0.501] P3 B kilidini aldı
+[   0.501] P3 ÜRETİM B değer=125 doluluk=1/5
+[   0.501] P3 B kilidini kubDelikıraktı
+[   0.501] C4 B kilidini aldı
+[   0.501] C4 TÜKETİM B değer=125 doluluk=0/5
+[   0.501] C4 B kilidini kubDelikıraktı
+[   0.501] P2 A kilidini aldı
+[   0.501] P2 ÜRETİM A değer=126 doluluk=1/5
+[   0.501] P2 A kilidini kubDelikıraktı
+[   0.502] C1 A kilidini aldı
+[   0.502] C1 TÜKETİM A değer=126 doluluk=0/5
+[   0.502] C1 A kilidini kubDelikıraktı
+[   0.502] P1 A kilidini aldı
+[   0.502] P1 ÜRETİM A değer=127 doluluk=1/5
+[   0.502] P1 A kilidini kubDelikıraktı
+[   0.502] C5 A kilidini aldı
+[   0.502] C5 TÜKETİM A değer=127 doluluk=0/5
+[   0.502] C5 A kilidini kubDelikıraktı
+[   0.502] C2 B kilidini aldı
+[   0.502] C2 B kilidini kubDelikıraktı
+[   0.502] C2 BEKLEME boş B
+[   0.502] P4 B kilidini aldı
+[   0.502] P4 ÜRETİM B değer=128 doluluk=1/5
+[   0.502] P4 B kilidini kubDelikıraktı
+[   0.503] C2 B kilidini aldı
+[   0.503] C2 TÜKETİM B değer=128 doluluk=0/5
+[   0.503] C2 B kilidini kubDelikıraktı
+[   0.516] C2 B kilidini aldı
+[   0.516] C2 B kilidini kubDelikıraktı
+[   0.516] C2 BEKLEME boş B
+[   0.516] P1 A kilidini aldı
+[   0.516] P1 ÜRETİM A değer=129 doluluk=1/5
+[   0.516] P1 A kilidini kubDelikıraktı
+[   0.517] P2 A kilidini aldı
+[   0.517] P2 ÜRETİM A değer=130 doluluk=2/5
+[   0.517] P2 A kilidini kubDelikıraktı
+[   0.517] C1 A kilidini aldı
+[   0.517] C1 TÜKETİM A değer=129 doluluk=1/5
+[   0.517] C1 A kilidini kubDelikıraktı
+[   0.517] C4 B kilidini aldı
+[   0.517] C4 B kilidini kubDelikıraktı
+[   0.517] C4 BEKLEME boş B
+[   0.517] C5 A kilidini aldı
+[   0.517] C5 TÜKETİM A değer=130 doluluk=0/5
+[   0.517] C5 A kilidini kubDelikıraktı
+[   0.518] P3 B kilidini aldı
+[   0.518] P3 ÜRETİM B değer=131 doluluk=1/5
+[   0.518] P3 B kilidini kubDelikıraktı
+[   0.518] C2 B kilidini aldı
+[   0.518] C2 TÜKETİM B değer=131 doluluk=0/5
+[   0.518] C2 B kilidini kubDelikıraktı
+[   0.518] P4 B kilidini aldı
+[   0.518] P4 ÜRETİM B değer=132 doluluk=1/5
+[   0.518] P4 B kilidini kubDelikıraktı
+[   0.518] C4 B kilidini aldı
+[   0.518] C4 TÜKETİM B değer=132 doluluk=0/5
+[   0.518] C4 B kilidini kubDelikıraktı
+[   0.531] P3 B kilidini aldı
+[   0.531] P3 ÜRETİM B değer=133 doluluk=1/5
+[   0.531] P3 B kilidini kubDelikıraktı
+[   0.532] C1 A kilidini aldı
+[   0.532] C1 A kilidini kubDelikıraktı
+[   0.532] C1 BEKLEME boş A
+[   0.532] P2 A kilidini aldı
+[   0.532] P2 ÜRETİM A değer=134 doluluk=1/5
+[   0.532] P2 A kilidini kubDelikıraktı
+[   0.532] C1 A kilidini aldı
+[   0.532] C1 TÜKETİM A değer=134 doluluk=0/5
+[   0.532] C1 A kilidini kubDelikıraktı
+[   0.532] C4 B kilidini aldı
+[   0.532] C4 TÜKETİM B değer=133 doluluk=0/5
+[   0.533] C4 B kilidini kubDelikıraktı
+[   0.533] C5 A kilidini aldı
+[   0.533] C5 A kilidini kubDelikıraktı
+[   0.533] C5 BEKLEME boş A
+[   0.533] P1 A kilidini aldı
+[   0.533] P1 ÜRETİM A değer=135 doluluk=1/5
+[   0.533] P1 A kilidini kubDelikıraktı
+[   0.533] P4 B kilidini aldı
+[   0.533] P4 ÜRETİM B değer=136 doluluk=1/5
+[   0.533] P4 B kilidini kubDelikıraktı
+[   0.533] C2 B kilidini aldı
+[   0.533] C2 TÜKETİM B değer=136 doluluk=0/5
+[   0.533] C2 B kilidini kubDelikıraktı
+[   0.534] C3 A kilidini aldı
+[   0.534] C3 TÜKETİM A değer=135 doluluk=0/5
+[   0.534] C3 A kilidini kubDelikıraktı
+[   0.545] P1 A kilidini aldı
+[   0.546] P1 ÜRETİM A değer=137 doluluk=1/5
+[   0.546] P1 A kilidini kubDelikıraktı
+[   0.546] C5 A kilidini aldı
+[   0.546] C5 TÜKETİM A değer=137 doluluk=0/5
+[   0.546] C5 A kilidini kubDelikıraktı
+[   0.546] P4 B kilidini aldı
+[   0.546] P4 ÜRETİM B değer=138 doluluk=1/5
+[   0.546] P4 B kilidini kubDelikıraktı
+[   0.546] P3 B kilidini aldı
+[   0.546] P3 ÜRETİM B değer=139 doluluk=2/5
+[   0.546] P3 B kilidini kubDelikıraktı
+[   0.546] C2 B kilidini aldı
+[   0.546] C2 TÜKETİM B değer=138 doluluk=1/5
+[   0.546] C2 B kilidini kubDelikıraktı
+[   0.546] P2 A kilidini aldı
+[   0.547] P2 ÜRETİM A değer=140 doluluk=1/5
+[   0.547] P2 A kilidini kubDelikıraktı
+[   0.547] C3 A kilidini aldı
+[   0.547] C3 TÜKETİM A değer=140 doluluk=0/5
+[   0.547] C3 A kilidini kubDelikıraktı
+[   0.547] C1 A kilidini aldı
+[   0.547] C1 A kilidini kubDelikıraktı
+[   0.547] C1 BEKLEME boş A
+[   0.547] C4 B kilidini aldı
+[   0.547] C4 TÜKETİM B değer=139 doluluk=0/5
+[   0.547] C4 B kilidini kubDelikıraktı
+[   0.561] P2 A kilidini aldı
+[   0.561] P2 ÜRETİM A değer=141 doluluk=1/5
+[   0.561] P2 A kilidini kubDelikıraktı
+[   0.561] C1 A kilidini aldı
+[   0.561] C1 TÜKETİM A değer=141 doluluk=0/5
+[   0.561] C1 A kilidini kubDelikıraktı
+[   0.561] C4 B kilidini aldı
+[   0.561] C4 B kilidini kubDelikıraktı
+[   0.561] C4 BEKLEME boş B
+[   0.561] C3 A kilidini aldı
+[   0.561] C3 A kilidini kubDelikıraktı
+[   0.562] C3 BEKLEME boş A
+[   0.562] P1 A kilidini aldı
+[   0.562] P1 ÜRETİM A değer=142 doluluk=1/5
+[   0.562] P1 A kilidini kubDelikıraktı
+[   0.562] C3 A kilidini aldı
+[   0.562] C3 TÜKETİM A değer=142 doluluk=0/5
+[   0.562] C3 A kilidini kubDelikıraktı
+[   0.562] C2 B kilidini aldı
+[   0.562] C2 B kilidini kubDelikıraktı
+[   0.562] C2 BEKLEME boş B
+[   0.562] P3 B kilidini aldı
+[   0.562] P3 ÜRETİM B değer=143 doluluk=1/5
+[   0.562] P3 B kilidini kubDelikıraktı
+[   0.562] C4 B kilidini aldı
+[   0.562] C4 TÜKETİM B değer=143 doluluk=0/5
+[   0.563] C4 B kilidini kubDelikıraktı
+[   0.563] P4 B kilidini aldı
+[   0.563] P4 ÜRETİM B değer=144 doluluk=1/5
+[   0.563] P4 B kilidini kubDelikıraktı
+[   0.563] C2 B kilidini aldı
+[   0.563] C2 TÜKETİM B değer=144 doluluk=0/5
+[   0.563] C2 B kilidini kubDelikıraktı
+[   0.563] C5 A kilidini aldı
+[   0.563] C5 A kilidini kubDelikıraktı
+[   0.563] C5 BEKLEME boş A
+[   0.577] C2 B kilidini aldı
+[   0.577] C2 B kilidini kubDelikıraktı
+[   0.577] C2 BEKLEME boş B
+[   0.577] P4 B kilidini aldı
+[   0.577] P4 ÜRETİM B değer=145 doluluk=1/5
+[   0.577] P4 B kilidini kubDelikıraktı
+[   0.577] C2 B kilidini aldı
+[   0.577] C2 TÜKETİM B değer=145 doluluk=0/5
+[   0.577] C2 B kilidini kubDelikıraktı
+[   0.577] C3 A kilidini aldı
+[   0.578] C3 A kilidini kubDelikıraktı
+[   0.578] C3 BEKLEME boş A
+[   0.578] P2 A kilidini aldı
+[   0.578] P2 ÜRETİM A değer=146 doluluk=1/5
+[   0.578] P2 A kilidini kubDelikıraktı
+[   0.578] C3 A kilidini aldı
+[   0.578] C3 TÜKETİM A değer=146 doluluk=0/5
+[   0.578] C3 A kilidini kubDelikıraktı
+[   0.578] C1 A kilidini aldı
+[   0.578] C1 A kilidini kubDelikıraktı
+[   0.578] C1 BEKLEME boş A
+[   0.578] P1 A kilidini aldı
+[   0.578] P1 ÜRETİM A değer=147 doluluk=1/5
+[   0.578] P1 A kilidini kubDelikıraktı
+[   0.578] C1 A kilidini aldı
+[   0.579] C1 TÜKETİM A değer=147 doluluk=0/5
+[   0.579] C1 A kilidini kubDelikıraktı
+[   0.579] C4 B kilidini aldı
+[   0.579] C4 B kilidini kubDelikıraktı
+[   0.579] C4 BEKLEME boş B
+[   0.579] P3 B kilidini aldı
+[   0.579] P3 ÜRETİM B değer=148 doluluk=1/5
+[   0.579] P3 B kilidini kubDelikıraktı
+[   0.579] C4 B kilidini aldı
+[   0.579] C4 TÜKETİM B değer=148 doluluk=0/5
+[   0.579] C4 B kilidini kubDelikıraktı
+[   0.592] C3 A kilidini aldı
+[   0.593] C3 A kilidini kubDelikıraktı
+[   0.593] C3 BEKLEME boş A
+[   0.593] P1 A kilidini aldı
+[   0.593] P1 ÜRETİM A değer=149 doluluk=1/5
+[   0.593] P1 A kilidini kubDelikıraktı
+[   0.593] P3 B kilidini aldı
+[   0.593] P3 ÜRETİM B değer=150 doluluk=1/5
+[   0.593] P3 B kilidini kubDelikıraktı
+[   0.593] P4 B kilidini aldı
+[   0.593] P4 ÜRETİM B değer=151 doluluk=2/5
+[   0.594] P4 B kilidini kubDelikıraktı
+[   0.594] C2 B kilidini aldı
+[   0.594] C2 TÜKETİM B değer=150 doluluk=1/5
+[   0.594] C2 B kilidini kubDelikıraktı
+[   0.594] P2 A kilidini aldı
+[   0.594] P2 ÜRETİM A değer=152 doluluk=2/5
+[   0.594] P2 A kilidini kubDelikıraktı
+[   0.594] C1 A kilidini aldı
+[   0.594] C1 TÜKETİM A değer=149 doluluk=1/5
+[   0.594] C1 A kilidini kubDelikıraktı
+[   0.594] C5 A kilidini aldı
+[   0.594] C5 TÜKETİM A değer=152 doluluk=0/5
+[   0.594] C5 A kilidini kubDelikıraktı
+[   0.594] C4 B kilidini aldı
+[   0.595] C4 TÜKETİM B değer=151 doluluk=0/5
+[   0.595] C4 B kilidini kubDelikıraktı
+[   0.608] C4 B kilidini aldı
+[   0.608] C4 B kilidini kubDelikıraktı
+[   0.608] C4 BEKLEME boş B
+[   0.608] C2 B kilidini aldı
+[   0.608] C2 B kilidini kubDelikıraktı
+[   0.608] C2 BEKLEME boş B
+[   0.609] P3 B kilidini aldı
+[   0.609] P3 ÜRETİM B değer=153 doluluk=1/5
+[   0.609] P3 B kilidini kubDelikıraktı
+[   0.609] C2 B kilidini aldı
+[   0.609] C2 TÜKETİM B değer=153 doluluk=0/5
+[   0.609] C2 B kilidini kubDelikıraktı
+[   0.609] P2 A kilidini aldı
+[   0.609] P2 ÜRETİM A değer=154 doluluk=1/5
+[   0.609] P2 A kilidini kubDelikıraktı
+[   0.609] C3 A kilidini aldı
+[   0.609] C3 TÜKETİM A değer=154 doluluk=0/5
+[   0.609] C3 A kilidini kubDelikıraktı
+[   0.609] C1 A kilidini aldı
+[   0.610] C1 A kilidini kubDelikıraktı
+[   0.610] C1 BEKLEME boş A
+[   0.610] P4 B kilidini aldı
+[   0.610] P4 ÜRETİM B değer=155 doluluk=1/5
+[   0.610] P4 B kilidini kubDelikıraktı
+[   0.610] P1 A kilidini aldı
+[   0.610] P1 ÜRETİM A değer=156 doluluk=1/5
+[   0.610] P1 A kilidini kubDelikıraktı
+[   0.610] C1 A kilidini aldı
+[   0.610] C1 TÜKETİM A değer=156 doluluk=0/5
+[   0.610] C1 A kilidini kubDelikıraktı
+[   0.610] C4 B kilidini aldı
+[   0.610] C4 TÜKETİM B değer=155 doluluk=0/5
+[   0.610] C4 B kilidini kubDelikıraktı
+[   0.610] C5 A kilidini aldı
+[   0.610] C5 A kilidini kubDelikıraktı
+[   0.610] C5 BEKLEME boş A
+[   0.623] P1 A kilidini aldı
+[   0.623] P1 ÜRETİM A değer=157 doluluk=1/5
+[   0.623] P1 A kilidini kubDelikıraktı
+[   0.624] C5 A kilidini aldı
+[   0.624] C5 TÜKETİM A değer=157 doluluk=0/5
+[   0.624] C5 A kilidini kubDelikıraktı
+[   0.624] C4 B kilidini aldı
+[   0.624] C4 B kilidini kubDelikıraktı
+[   0.624] C4 BEKLEME boş B
+[   0.624] C2 B kilidini aldı
+[   0.624] C2 B kilidini kubDelikıraktı
+[   0.624] C2 BEKLEME boş B
+[   0.624] P4 B kilidini aldı
+[   0.624] P4 ÜRETİM B değer=158 doluluk=1/5
+[   0.624] P4 B kilidini kubDelikıraktı
+[   0.624] C2 B kilidini aldı
+[   0.624] C2 TÜKETİM B değer=158 doluluk=0/5
+[   0.624] C2 B kilidini kubDelikıraktı
+[   0.625] C3 A kilidini aldı
+[   0.625] C3 A kilidini kubDelikıraktı
+[   0.625] C3 BEKLEME boş A
+[   0.625] P3 B kilidini aldı
+[   0.625] P3 ÜRETİM B değer=159 doluluk=1/5
+[   0.625] P3 B kilidini kubDelikıraktı
+[   0.625] C4 B kilidini aldı
+[   0.625] C4 TÜKETİM B değer=159 doluluk=0/5
+[   0.625] C4 B kilidini kubDelikıraktı
+[   0.625] P2 A kilidini aldı
+[   0.625] P2 ÜRETİM A değer=160 doluluk=1/5
+[   0.625] P2 A kilidini kubDelikıraktı
+[   0.625] C1 A kilidini aldı
+[   0.625] C1 TÜKETİM A değer=160 doluluk=0/5
+[   0.625] C1 A kilidini kubDelikıraktı
+[   0.639] C4 B kilidini aldı
+[   0.639] C4 B kilidini kubDelikıraktı
+[   0.639] C4 BEKLEME boş B
+[   0.639] P2 A kilidini aldı
+[   0.639] P2 ÜRETİM A değer=161 doluluk=1/5
+[   0.640] P2 A kilidini kubDelikıraktı
+[   0.640] C2 B kilidini aldı
+[   0.640] C2 B kilidini kubDelikıraktı
+[   0.640] C2 BEKLEME boş B
+[   0.640] P3 B kilidini aldı
+[   0.640] P3 ÜRETİM B değer=162 doluluk=1/5
+[   0.640] P3 B kilidini kubDelikıraktı
+[   0.640] C3 A kilidini aldı
+[   0.640] C3 TÜKETİM A değer=161 doluluk=0/5
+[   0.640] C3 A kilidini kubDelikıraktı
+[   0.640] C5 A kilidini aldı
+[   0.640] C5 A kilidini kubDelikıraktı
+[   0.640] C5 BEKLEME boş A
+[   0.640] C1 A kilidini aldı
+[   0.640] C1 A kilidini kubDelikıraktı
+[   0.641] C1 BEKLEME boş A
+[   0.641] P4 B kilidini aldı
+[   0.641] P4 ÜRETİM B değer=163 doluluk=2/5
+[   0.641] P4 B kilidini kubDelikıraktı
+[   0.641] P1 A kilidini aldı
+[   0.641] P1 ÜRETİM A değer=164 doluluk=1/5
+[   0.641] P1 A kilidini kubDelikıraktı
+[   0.641] C1 A kilidini aldı
+[   0.641] C1 TÜKETİM A değer=164 doluluk=0/5
+[   0.641] C1 A kilidini kubDelikıraktı
+[   0.641] C2 B kilidini aldı
+[   0.641] C2 TÜKETİM B değer=162 doluluk=1/5
+[   0.641] C2 B kilidini kubDelikıraktı
+[   0.641] C4 B kilidini aldı
+[   0.641] C4 TÜKETİM B değer=163 doluluk=0/5
+[   0.641] C4 B kilidini kubDelikıraktı
+[   0.654] C1 A kilidini aldı
+[   0.654] C1 A kilidini kubDelikıraktı
+[   0.654] C1 BEKLEME boş A
+[   0.655] P1 A kilidini aldı
+[   0.655] P1 ÜRETİM A değer=165 doluluk=1/5
+[   0.655] P1 A kilidini kubDelikıraktı
+[   0.655] C1 A kilidini aldı
+[   0.655] C1 TÜKETİM A değer=165 doluluk=0/5
+[   0.655] C1 A kilidini kubDelikıraktı
+[   0.655] P4 B kilidini aldı
+[   0.655] P4 ÜRETİM B değer=166 doluluk=1/5
+[   0.655] P4 B kilidini kubDelikıraktı
+[   0.655] P3 B kilidini aldı
+[   0.655] P3 ÜRETİM B değer=167 doluluk=2/5
+[   0.656] P3 B kilidini kubDelikıraktı
+[   0.656] P2 A kilidini aldı
+[   0.656] P2 ÜRETİM A değer=168 doluluk=1/5
+[   0.656] P2 A kilidini kubDelikıraktı
+[   0.656] C5 A kilidini aldı
+[   0.656] C5 TÜKETİM A değer=168 doluluk=0/5
+[   0.656] C5 A kilidini kubDelikıraktı
+[   0.656] C2 B kilidini aldı
+[   0.656] C2 TÜKETİM B değer=166 doluluk=1/5
+[   0.656] C2 B kilidini kubDelikıraktı
+[   0.656] C3 A kilidini aldı
+[   0.656] C3 A kilidini kubDelikıraktı
+[   0.656] C3 BEKLEME boş A
+[   0.656] C4 B kilidini aldı
+[   0.656] C4 TÜKETİM B değer=167 doluluk=0/5
+[   0.656] C4 B kilidini kubDelikıraktı
+[   0.670] C5 A kilidini aldı
+[   0.671] C5 A kilidini kubDelikıraktı
+[   0.671] C5 BEKLEME boş A
+[   0.671] P1 A kilidini aldı
+[   0.671] P1 ÜRETİM A değer=169 doluluk=1/5
+[   0.671] P1 A kilidini kubDelikıraktı
+[   0.671] C5 A kilidini aldı
+[   0.671] C5 TÜKETİM A değer=169 doluluk=0/5
+[   0.671] C5 A kilidini kubDelikıraktı
+[   0.672] P3 B kilidini aldı
+[   0.672] P3 ÜRETİM B değer=170 doluluk=1/5
+[   0.672] P3 B kilidini kubDelikıraktı
+[   0.672] C1 A kilidini aldı
+[   0.672] C1 A kilidini kubDelikıraktı
+[   0.672] C1 BEKLEME boş A
+[   0.672] P2 A kilidini aldı
+[   0.672] P2 ÜRETİM A değer=171 doluluk=1/5
+[   0.672] P2 A kilidini kubDelikıraktı
+[   0.672] C3 A kilidini aldı
+[   0.672] C3 TÜKETİM A değer=171 doluluk=0/5
+[   0.672] C3 A kilidini kubDelikıraktı
+[   0.672] P4 B kilidini aldı
+[   0.672] P4 ÜRETİM B değer=172 doluluk=2/5
+[   0.672] P4 B kilidini kubDelikıraktı
+[   0.673] C4 B kilidini aldı
+[   0.673] C4 TÜKETİM B değer=170 doluluk=1/5
+[   0.673] C4 B kilidini kubDelikıraktı
+[   0.673] C2 B kilidini aldı
+[   0.673] C2 TÜKETİM B değer=172 doluluk=0/5
+[   0.673] C2 B kilidini kubDelikıraktı
+[   0.686] P4 B kilidini aldı
+[   0.686] P4 ÜRETİM B değer=173 doluluk=1/5
+[   0.686] P4 B kilidini kubDelikıraktı
+[   0.686] C2 B kilidini aldı
+[   0.686] C2 TÜKETİM B değer=173 doluluk=0/5
+[   0.686] C2 B kilidini kubDelikıraktı
+[   0.686] C4 B kilidini aldı
+[   0.686] C4 B kilidini kubDelikıraktı
+[   0.686] C4 BEKLEME boş B
+[   0.686] P1 A kilidini aldı
+[   0.686] P1 ÜRETİM A değer=174 doluluk=1/5
+[   0.687] P1 A kilidini kubDelikıraktı
+[   0.687] C5 A kilidini aldı
+[   0.687] C5 TÜKETİM A değer=174 doluluk=0/5
+[   0.687] C5 A kilidini kubDelikıraktı
+[   0.687] C3 A kilidini aldı
+[   0.687] C3 A kilidini kubDelikıraktı
+[   0.687] C3 BEKLEME boş A
+[   0.687] P2 A kilidini aldı
+[   0.687] P2 ÜRETİM A değer=175 doluluk=1/5
+[   0.687] P2 A kilidini kubDelikıraktı
+[   0.687] C3 A kilidini aldı
+[   0.687] C3 TÜKETİM A değer=175 doluluk=0/5
+[   0.687] C3 A kilidini kubDelikıraktı
+[   0.688] P3 B kilidini aldı
+[   0.688] P3 ÜRETİM B değer=176 doluluk=1/5
+[   0.688] P3 B kilidini kubDelikıraktı
+[   0.688] C4 B kilidini aldı
+[   0.688] C4 TÜKETİM B değer=176 doluluk=0/5
+[   0.688] C4 B kilidini kubDelikıraktı
+[   0.701] P3 B kilidini aldı
+[   0.701] P3 ÜRETİM B değer=177 doluluk=1/5
+[   0.701] P3 B kilidini kubDelikıraktı
+[   0.702] P2 A kilidini aldı
+[   0.702] P2 ÜRETİM A değer=178 doluluk=1/5
+[   0.702] P2 A kilidini kubDelikıraktı
+[   0.702] P1 A kilidini aldı
+[   0.702] P1 ÜRETİM A değer=179 doluluk=2/5
+[   0.702] P1 A kilidini kubDelikıraktı
+[   0.702] C3 A kilidini aldı
+[   0.702] C3 TÜKETİM A değer=178 doluluk=1/5
+[   0.702] C3 A kilidini kubDelikıraktı
+[   0.702] P4 B kilidini aldı
+[   0.702] P4 ÜRETİM B değer=180 doluluk=2/5
+[   0.702] P4 B kilidini kubDelikıraktı
+[   0.702] C5 A kilidini aldı
+[   0.702] C5 TÜKETİM A değer=179 doluluk=0/5
+[   0.702] C5 A kilidini kubDelikıraktı
+[   0.703] C2 B kilidini aldı
+[   0.703] C2 TÜKETİM B değer=177 doluluk=1/5
+[   0.703] C2 B kilidini kubDelikıraktı
+[   0.703] C4 B kilidini aldı
+[   0.703] C4 TÜKETİM B değer=180 doluluk=0/5
+[   0.703] C4 B kilidini kubDelikıraktı
+[   0.717] P4 B kilidini aldı
+[   0.717] P4 ÜRETİM B değer=181 doluluk=1/5
+[   0.717] P4 B kilidini kubDelikıraktı
+[   0.717] C5 A kilidini aldı
+[   0.717] C5 A kilidini kubDelikıraktı
+[   0.717] C5 BEKLEME boş A
+[   0.717] C2 B kilidini aldı
+[   0.717] C2 TÜKETİM B değer=181 doluluk=0/5
+[   0.717] C2 B kilidini kubDelikıraktı
+[   0.717] C3 A kilidini aldı
+[   0.718] C3 A kilidini kubDelikıraktı
+[   0.718] C3 BEKLEME boş A
+[   0.718] P3 B kilidini aldı
+[   0.718] P3 ÜRETİM B değer=182 doluluk=1/5
+[   0.718] P3 B kilidini kubDelikıraktı
+[   0.718] P1 A kilidini aldı
+[   0.718] P1 ÜRETİM A değer=183 doluluk=1/5
+[   0.718] P1 A kilidini kubDelikıraktı
+[   0.718] C5 A kilidini aldı
+[   0.718] C5 TÜKETİM A değer=183 doluluk=0/5
+[   0.718] C5 A kilidini kubDelikıraktı
+[   0.718] C4 B kilidini aldı
+[   0.718] C4 TÜKETİM B değer=182 doluluk=0/5
+[   0.718] C4 B kilidini kubDelikıraktı
+[   0.718] P2 A kilidini aldı
+[   0.719] P2 ÜRETİM A değer=184 doluluk=1/5
+[   0.719] P2 A kilidini kubDelikıraktı
+[   0.719] C3 A kilidini aldı
+[   0.719] C3 TÜKETİM A değer=184 doluluk=0/5
+[   0.719] C3 A kilidini kubDelikıraktı
+[   0.732] P2 A kilidini aldı
+[   0.733] P2 ÜRETİM A değer=185 doluluk=1/5
+[   0.733] P2 A kilidini kubDelikıraktı
+[   0.733] C5 A kilidini aldı
+[   0.733] C5 TÜKETİM A değer=185 doluluk=0/5
+[   0.733] C5 A kilidini kubDelikıraktı
+[   0.733] C3 A kilidini aldı
+[   0.733] C3 A kilidini kubDelikıraktı
+[   0.733] C3 BEKLEME boş A
+[   0.733] C2 B kilidini aldı
+[   0.733] C2 B kilidini kubDelikıraktı
+[   0.733] C2 BEKLEME boş B
+[   0.733] P3 B kilidini aldı
+[   0.733] P3 ÜRETİM B değer=186 doluluk=1/5
+[   0.733] P3 B kilidini kubDelikıraktı
+[   0.734] C2 B kilidini aldı
+[   0.734] C2 TÜKETİM B değer=186 doluluk=0/5
+[   0.734] C2 B kilidini kubDelikıraktı
+[   0.734] C4 B kilidini aldı
+[   0.734] C4 B kilidini kubDelikıraktı
+[   0.734] C4 BEKLEME boş B
+[   0.734] P1 A kilidini aldı
+[   0.734] P1 ÜRETİM A değer=187 doluluk=1/5
+[   0.734] P1 A kilidini kubDelikıraktı
+[   0.734] C3 A kilidini aldı
+[   0.734] C3 TÜKETİM A değer=187 doluluk=0/5
+[   0.734] C3 A kilidini kubDelikıraktı
+[   0.734] P4 B kilidini aldı
+[   0.734] P4 ÜRETİM B değer=188 doluluk=1/5
+[   0.734] P4 B kilidini kubDelikıraktı
+[   0.735] C4 B kilidini aldı
+[   0.735] C4 TÜKETİM B değer=188 doluluk=0/5
+[   0.735] C4 B kilidini kubDelikıraktı
+[   0.748] P1 A kilidini aldı
+[   0.748] P1 ÜRETİM A değer=189 doluluk=1/5
+[   0.748] P1 A kilidini kubDelikıraktı
+[   0.748] C1 A kilidini aldı
+[   0.749] C1 TÜKETİM A değer=189 doluluk=0/5
+[   0.749] C1 A kilidini kubDelikıraktı
+[   0.749] C5 A kilidini aldı
+[   0.749] C5 A kilidini kubDelikıraktı
+[   0.749] C5 BEKLEME boş A
+[   0.749] P4 B kilidini aldı
+[   0.749] P4 ÜRETİM B değer=190 doluluk=1/5
+[   0.749] P4 B kilidini kubDelikıraktı
+[   0.749] C4 B kilidini aldı
+[   0.749] C4 TÜKETİM B değer=190 doluluk=0/5
+[   0.749] C4 B kilidini kubDelikıraktı
+[   0.749] P2 A kilidini aldı
+[   0.750] P2 ÜRETİM A değer=191 doluluk=1/5
+[   0.750] P2 A kilidini kubDelikıraktı
+[   0.750] C5 A kilidini aldı
+[   0.750] C5 TÜKETİM A değer=191 doluluk=0/5
+[   0.750] C5 A kilidini kubDelikıraktı
+[   0.750] C3 A kilidini aldı
+[   0.750] C3 A kilidini kubDelikıraktı
+[   0.750] C3 BEKLEME boş A
+[   0.750] C2 B kilidini aldı
+[   0.750] C2 B kilidini kubDelikıraktı
+[   0.750] C2 BEKLEME boş B
+[   0.750] P3 B kilidini aldı
+[   0.750] P3 ÜRETİM B değer=192 doluluk=1/5
+[   0.750] P3 B kilidini kubDelikıraktı
+[   0.750] C2 B kilidini aldı
+[   0.750] C2 TÜKETİM B değer=192 doluluk=0/5
+[   0.751] C2 B kilidini kubDelikıraktı
+[   0.763] C5 A kilidini aldı
+[   0.764] C5 A kilidini kubDelikıraktı
+[   0.764] C5 BEKLEME boş A
+[   0.764] P2 A kilidini aldı
+[   0.764] P2 ÜRETİM A değer=193 doluluk=1/5
+[   0.764] P2 A kilidini kubDelikıraktı
+[   0.764] C5 A kilidini aldı
+[   0.764] C5 TÜKETİM A değer=193 doluluk=0/5
+[   0.764] C5 A kilidini kubDelikıraktı
+[   0.764] C1 A kilidini aldı
+[   0.764] C1 A kilidini kubDelikıraktı
+[   0.765] C1 BEKLEME boş A
+[   0.765] C4 B kilidini aldı
+[   0.765] C4 B kilidini kubDelikıraktı
+[   0.765] C4 BEKLEME boş B
+[   0.765] P3 B kilidini aldı
+[   0.765] P3 ÜRETİM B değer=194 doluluk=1/5
+[   0.765] P3 B kilidini kubDelikıraktı
+[   0.765] C4 B kilidini aldı
+[   0.765] C4 TÜKETİM B değer=194 doluluk=0/5
+[   0.765] C4 B kilidini kubDelikıraktı
+[   0.765] P1 A kilidini aldı
+[   0.765] P1 ÜRETİM A değer=195 doluluk=1/5
+[   0.765] P1 A kilidini kubDelikıraktı
+[   0.765] P4 B kilidini aldı
+[   0.766] P4 ÜRETİM B değer=196 doluluk=1/5
+[   0.766] P4 B kilidini kubDelikıraktı
+[   0.766] C2 B kilidini aldı
+[   0.766] C2 TÜKETİM B değer=196 doluluk=0/5
+[   0.766] C2 B kilidini kubDelikıraktı
+[   0.766] C1 A kilidini aldı
+[   0.766] C1 TÜKETİM A değer=195 doluluk=0/5
+[   0.766] C1 A kilidini kubDelikıraktı
+[   0.779] P3 B kilidini aldı
+[   0.779] P3 ÜRETİM B değer=197 doluluk=1/5
+[   0.780] P3 B kilidini kubDelikıraktı
+[   0.780] C2 B kilidini aldı
+[   0.780] C2 TÜKETİM B değer=197 doluluk=0/5
+[   0.780] C2 B kilidini kubDelikıraktı
+[   0.780] C1 A kilidini aldı
+[   0.780] C1 A kilidini kubDelikıraktı
+[   0.780] C1 BEKLEME boş A
+[   0.780] P1 A kilidini aldı
+[   0.780] P1 ÜRETİM A değer=198 doluluk=1/5
+[   0.780] P1 A kilidini kubDelikıraktı
+[   0.780] P2 A kilidini aldı
+[   0.780] P2 ÜRETİM A değer=199 doluluk=2/5
+[   0.780] P2 A kilidini kubDelikıraktı
+[   0.780] C4 B kilidini aldı
+[   0.780] C4 B kilidini kubDelikıraktı
+[   0.781] C4 BEKLEME boş B
+[   0.781] C5 A kilidini aldı
+[   0.781] C5 TÜKETİM A değer=198 doluluk=1/5
+[   0.781] C5 A kilidini kubDelikıraktı
+[   0.781] P4 B kilidini aldı
+[   0.781] P4 ÜRETİM B değer=200 doluluk=1/5
+[   0.781] P4 B kilidini kubDelikıraktı
+[   0.781] C4 B kilidini aldı
+[   0.781] C4 TÜKETİM B değer=200 doluluk=0/5
+[   0.781] C4 B kilidini kubDelikıraktı
+[   0.781] C3 A kilidini aldı
+[   0.781] C3 TÜKETİM A değer=199 doluluk=0/5
+[   0.781] C3 A kilidini kubDelikıraktı
+[   0.795] P2 A kilidini aldı
+[   0.796] P2 ÜRETİM A değer=201 doluluk=1/5
+[   0.796] P2 A kilidini kubDelikıraktı
+[   0.796] C5 A kilidini aldı
+[   0.796] C5 TÜKETİM A değer=201 doluluk=0/5
+[   0.796] C5 A kilidini kubDelikıraktı
+[   0.796] C3 A kilidini aldı
+[   0.796] C3 A kilidini kubDelikıraktı
+[   0.796] C3 BEKLEME boş A
+[   0.796] C2 B kilidini aldı
+[   0.796] C2 B kilidini kubDelikıraktı
+[   0.796] C2 BEKLEME boş B
+[   0.796] P3 B kilidini aldı
+[   0.796] P3 ÜRETİM B değer=202 doluluk=1/5
+[   0.796] P3 B kilidini kubDelikıraktı
+[   0.797] C4 B kilidini aldı
+[   0.797] C4 TÜKETİM B değer=202 doluluk=0/5
+[   0.797] C4 B kilidini kubDelikıraktı
+[   0.797] P4 B kilidini aldı
+[   0.797] P4 ÜRETİM B değer=203 doluluk=1/5
+[   0.797] P4 B kilidini kubDelikıraktı
+[   0.797] C2 B kilidini aldı
+[   0.797] C2 TÜKETİM B değer=203 doluluk=0/5
+[   0.797] C2 B kilidini kubDelikıraktı
+[   0.797] P1 A kilidini aldı
+[   0.797] P1 ÜRETİM A değer=204 doluluk=1/5
+[   0.797] P1 A kilidini kubDelikıraktı
+[   0.797] C3 A kilidini aldı
+[   0.797] C3 TÜKETİM A değer=204 doluluk=0/5
+[   0.798] C3 A kilidini kubDelikıraktı
+[   0.811] P1 A kilidini aldı
+[   0.812] P1 ÜRETİM A değer=205 doluluk=1/5
+[   0.812] P1 A kilidini kubDelikıraktı
+[   0.812] P4 B kilidini aldı
+[   0.812] P4 ÜRETİM B değer=206 doluluk=1/5
+[   0.812] P4 B kilidini kubDelikıraktı
+[   0.812] P2 A kilidini aldı
+[   0.812] P2 ÜRETİM A değer=207 doluluk=2/5
+[   0.812] P2 A kilidini kubDelikıraktı
+[   0.812] C2 B kilidini aldı
+[   0.812] C2 TÜKETİM B değer=206 doluluk=0/5
+[   0.812] C2 B kilidini kubDelikıraktı
+[   0.812] P3 B kilidini aldı
+[   0.812] P3 ÜRETİM B değer=208 doluluk=1/5
+[   0.813] P3 B kilidini kubDelikıraktı
+[   0.813] C5 A kilidini aldı
+[   0.813] C5 TÜKETİM A değer=205 doluluk=1/5
+[   0.813] C5 A kilidini kubDelikıraktı
+[   0.813] C4 B kilidini aldı
+[   0.813] C4 TÜKETİM B değer=208 doluluk=0/5
+[   0.813] C4 B kilidini kubDelikıraktı
+[   0.813] C3 A kilidini aldı
+[   0.813] C3 TÜKETİM A değer=207 doluluk=0/5
+[   0.813] C3 A kilidini kubDelikıraktı
+[   0.827] P3 B kilidini aldı
+[   0.828] P3 ÜRETİM B değer=209 doluluk=1/5
+[   0.828] P3 B kilidini kubDelikıraktı
+[   0.828] C5 A kilidini aldı
+[   0.828] C5 A kilidini kubDelikıraktı
+[   0.828] C5 BEKLEME boş A
+[   0.828] C2 B kilidini aldı
+[   0.828] C2 TÜKETİM B değer=209 doluluk=0/5
+[   0.828] C2 B kilidini kubDelikıraktı
+[   0.828] P2 A kilidini aldı
+[   0.828] P2 ÜRETİM A değer=210 doluluk=1/5
+[   0.828] P2 A kilidini kubDelikıraktı
+[   0.828] C3 A kilidini aldı
+[   0.828] C3 TÜKETİM A değer=210 doluluk=0/5
+[   0.829] C3 A kilidini kubDelikıraktı
+[   0.829] P4 B kilidini aldı
+[   0.829] P4 ÜRETİM B değer=211 doluluk=1/5
+[   0.829] P4 B kilidini kubDelikıraktı
+[   0.829] C4 B kilidini aldı
+[   0.829] C4 TÜKETİM B değer=211 doluluk=0/5
+[   0.829] C4 B kilidini kubDelikıraktı
+[   0.829] P1 A kilidini aldı
+[   0.829] P1 ÜRETİM A değer=212 doluluk=1/5
+[   0.829] P1 A kilidini kubDelikıraktı
+[   0.829] C5 A kilidini aldı
+[   0.829] C5 TÜKETİM A değer=212 doluluk=0/5
+[   0.829] C5 A kilidini kubDelikıraktı
+[   0.842] P1 A kilidini aldı
+[   0.843] P1 ÜRETİM A değer=213 doluluk=1/5
+[   0.843] P1 A kilidini kubDelikıraktı
+[   0.843] C1 A kilidini aldı
+[   0.843] C1 TÜKETİM A değer=213 doluluk=0/5
+[   0.843] C1 A kilidini kubDelikıraktı
+[   0.843] P2 A kilidini aldı
+[   0.843] P2 ÜRETİM A değer=214 doluluk=1/5
+[   0.843] P2 A kilidini kubDelikıraktı
+[   0.843] C5 A kilidini aldı
+[   0.843] C5 TÜKETİM A değer=214 doluluk=0/5
+[   0.843] C5 A kilidini kubDelikıraktı
+[   0.843] P3 B kilidini aldı
+[   0.843] P3 ÜRETİM B değer=215 doluluk=1/5
+[   0.843] P3 B kilidini kubDelikıraktı
+[   0.843] C3 A kilidini aldı
+[   0.843] C3 A kilidini kubDelikıraktı
+[   0.844] C3 BEKLEME boş A
+[   0.844] P4 B kilidini aldı
+[   0.844] P4 ÜRETİM B değer=216 doluluk=2/5
+[   0.844] P4 B kilidini kubDelikıraktı
+[   0.844] C2 B kilidini aldı
+[   0.844] C2 TÜKETİM B değer=215 doluluk=1/5
+[   0.844] C2 B kilidini kubDelikıraktı
+[   0.844] C4 B kilidini aldı
+[   0.844] C4 TÜKETİM B değer=216 doluluk=0/5
+[   0.844] C4 B kilidini kubDelikıraktı
+[   0.858] C4 B kilidini aldı
+[   0.858] C4 B kilidini kubDelikıraktı
+[   0.858] C4 BEKLEME boş B
+[   0.858] P4 B kilidini aldı
+[   0.858] P4 ÜRETİM B değer=217 doluluk=1/5
+[   0.858] P4 B kilidini kubDelikıraktı
+[   0.859] C4 B kilidini aldı
+[   0.859] C4 TÜKETİM B değer=217 doluluk=0/5
+[   0.859] C4 B kilidini kubDelikıraktı
+[   0.859] C2 B kilidini aldı
+[   0.859] C2 B kilidini kubDelikıraktı
+[   0.859] C2 BEKLEME boş B
+[   0.859] P1 A kilidini aldı
+[   0.859] P1 ÜRETİM A değer=218 doluluk=1/5
+[   0.859] P1 A kilidini kubDelikıraktı
+[   0.859] C3 A kilidini aldı
+[   0.859] C3 TÜKETİM A değer=218 doluluk=0/5
+[   0.859] C3 A kilidini kubDelikıraktı
+[   0.859] P3 B kilidini aldı
+[   0.859] P3 ÜRETİM B değer=219 doluluk=1/5
+[   0.859] P3 B kilidini kubDelikıraktı
+[   0.860] C2 B kilidini aldı
+[   0.860] C2 TÜKETİM B değer=219 doluluk=0/5
+[   0.860] C2 B kilidini kubDelikıraktı
+[   0.860] P2 A kilidini aldı
+[   0.860] P2 ÜRETİM A değer=220 doluluk=1/5
+[   0.860] P2 A kilidini kubDelikıraktı
+[   0.860] C5 A kilidini aldı
+[   0.860] C5 TÜKETİM A değer=220 doluluk=0/5
+[   0.860] C5 A kilidini kubDelikıraktı
+[   0.860] C1 A kilidini aldı
+[   0.860] C1 A kilidini kubDelikıraktı
+[   0.860] C1 BEKLEME boş A
+[   0.873] C5 A kilidini aldı
+[   0.874] C5 A kilidini kubDelikıraktı
+[   0.874] C5 BEKLEME boş A
+[   0.874] P3 B kilidini aldı
+[   0.874] P3 ÜRETİM B değer=221 doluluk=1/5
+[   0.874] P3 B kilidini kubDelikıraktı
+[   0.874] P1 A kilidini aldı
+[   0.874] P1 ÜRETİM A değer=222 doluluk=1/5
+[   0.874] P1 A kilidini kubDelikıraktı
+[   0.874] C5 A kilidini aldı
+[   0.874] C5 TÜKETİM A değer=222 doluluk=0/5
+[   0.874] C5 A kilidini kubDelikıraktı
+[   0.874] C2 B kilidini aldı
+[   0.874] C2 TÜKETİM B değer=221 doluluk=0/5
+[   0.874] C2 B kilidini kubDelikıraktı
+[   0.875] P2 A kilidini aldı
+[   0.875] P2 ÜRETİM A değer=223 doluluk=1/5
+[   0.875] P2 A kilidini kubDelikıraktı
+[   0.875] C1 A kilidini aldı
+[   0.875] C1 TÜKETİM A değer=223 doluluk=0/5
+[   0.875] C1 A kilidini kubDelikıraktı
+[   0.875] C4 B kilidini aldı
+[   0.875] C4 B kilidini kubDelikıraktı
+[   0.875] C4 BEKLEME boş B
+[   0.875] C3 A kilidini aldı
+[   0.875] C3 A kilidini kubDelikıraktı
+[   0.875] C3 BEKLEME boş A
+[   0.875] P4 B kilidini aldı
+[   0.875] P4 ÜRETİM B değer=224 doluluk=1/5
+[   0.875] P4 B kilidini kubDelikıraktı
+[   0.876] C4 B kilidini aldı
+[   0.876] C4 TÜKETİM B değer=224 doluluk=0/5
+[   0.876] C4 B kilidini kubDelikıraktı
+[   0.889] P2 A kilidini aldı
+[   0.889] P2 ÜRETİM A değer=225 doluluk=1/5
+[   0.889] P2 A kilidini kubDelikıraktı
+[   0.889] C3 A kilidini aldı
+[   0.889] C3 TÜKETİM A değer=225 doluluk=0/5
+[   0.889] C3 A kilidini kubDelikıraktı
+[   0.889] C4 B kilidini aldı
+[   0.890] C4 B kilidini kubDelikıraktı
+[   0.890] C4 BEKLEME boş B
+[   0.890] P4 B kilidini aldı
+[   0.890] P4 ÜRETİM B değer=226 doluluk=1/5
+[   0.890] P4 B kilidini kubDelikıraktı
+[   0.890] C4 B kilidini aldı
+[   0.890] C4 TÜKETİM B değer=226 doluluk=0/5
+[   0.890] C4 B kilidini kubDelikıraktı
+[   0.890] P1 A kilidini aldı
+[   0.890] P1 ÜRETİM A değer=227 doluluk=1/5
+[   0.890] P1 A kilidini kubDelikıraktı
+[   0.890] C1 A kilidini aldı
+[   0.890] C1 TÜKETİM A değer=227 doluluk=0/5
+[   0.890] C1 A kilidini kubDelikıraktı
+[   0.890] C5 A kilidini aldı
+[   0.890] C5 A kilidini kubDelikıraktı
+[   0.891] C5 BEKLEME boş A
+[   0.891] P3 B kilidini aldı
+[   0.891] P3 ÜRETİM B değer=228 doluluk=1/5
+[   0.891] P3 B kilidini kubDelikıraktı
+[   0.891] C2 B kilidini aldı
+[   0.891] C2 TÜKETİM B değer=228 doluluk=0/5
+[   0.891] C2 B kilidini kubDelikıraktı
+[   0.905] P3 B kilidini aldı
+[   0.905] P3 ÜRETİM B değer=229 doluluk=1/5
+[   0.905] P3 B kilidini kubDelikıraktı
+[   0.905] C1 A kilidini aldı
+[   0.905] C1 A kilidini kubDelikıraktı
+[   0.905] C1 BEKLEME boş A
+[   0.905] P2 A kilidini aldı
+[   0.905] P2 ÜRETİM A değer=230 doluluk=1/5
+[   0.905] P2 A kilidini kubDelikıraktı
+[   0.905] C1 A kilidini aldı
+[   0.906] C1 TÜKETİM A değer=230 doluluk=0/5
+[   0.906] C1 A kilidini kubDelikıraktı
+[   0.906] C3 A kilidini aldı
+[   0.906] C3 A kilidini kubDelikıraktı
+[   0.906] C3 BEKLEME boş A
+[   0.906] P1 A kilidini aldı
+[   0.906] P1 ÜRETİM A değer=231 doluluk=1/5
+[   0.906] P1 A kilidini kubDelikıraktı
+[   0.906] C4 B kilidini aldı
+[   0.906] C4 TÜKETİM B değer=229 doluluk=0/5
+[   0.906] C4 B kilidini kubDelikıraktı
+[   0.906] C5 A kilidini aldı
+[   0.906] C5 TÜKETİM A değer=231 doluluk=0/5
+[   0.906] C5 A kilidini kubDelikıraktı
+[   0.906] P4 B kilidini aldı
+[   0.906] P4 ÜRETİM B değer=232 doluluk=1/5
+[   0.906] P4 B kilidini kubDelikıraktı
+[   0.907] C2 B kilidini aldı
+[   0.907] C2 TÜKETİM B değer=232 doluluk=0/5
+[   0.907] C2 B kilidini kubDelikıraktı
+[   0.920] C5 A kilidini aldı
+[   0.920] C5 A kilidini kubDelikıraktı
+[   0.920] C5 BEKLEME boş A
+[   0.921] C4 B kilidini aldı
+[   0.921] C4 B kilidini kubDelikıraktı
+[   0.921] C4 BEKLEME boş B
+[   0.921] P1 A kilidini aldı
+[   0.921] P1 ÜRETİM A değer=233 doluluk=1/5
+[   0.921] P1 A kilidini kubDelikıraktı
+[   0.921] P4 B kilidini aldı
+[   0.921] P4 ÜRETİM B değer=234 doluluk=1/5
+[   0.921] P4 B kilidini kubDelikıraktı
+[   0.921] C4 B kilidini aldı
+[   0.921] C4 TÜKETİM B değer=234 doluluk=0/5
+[   0.921] C4 B kilidini kubDelikıraktı
+[   0.921] C3 A kilidini aldı
+[   0.921] C3 TÜKETİM A değer=233 doluluk=0/5
+[   0.921] C3 A kilidini kubDelikıraktı
+[   0.922] C2 B kilidini aldı
+[   0.922] C2 B kilidini kubDelikıraktı
+[   0.922] C2 BEKLEME boş B
+[   0.922] P2 A kilidini aldı
+[   0.922] P2 ÜRETİM A değer=235 doluluk=1/5
+[   0.922] P2 A kilidini kubDelikıraktı
+[   0.922] P3 B kilidini aldı
+[   0.922] P3 ÜRETİM B değer=236 doluluk=1/5
+[   0.922] P3 B kilidini kubDelikıraktı
+[   0.922] C2 B kilidini aldı
+[   0.922] C2 TÜKETİM B değer=236 doluluk=0/5
+[   0.922] C2 B kilidini kubDelikıraktı
+[   0.922] C5 A kilidini aldı
+[   0.922] C5 TÜKETİM A değer=235 doluluk=0/5
+[   0.922] C5 A kilidini kubDelikıraktı
+[   0.923] C1 A kilidini aldı
+[   0.923] C1 A kilidini kubDelikıraktı
+[   0.923] C1 BEKLEME boş A
+[   0.935] C5 A kilidini aldı
+[   0.935] C5 A kilidini kubDelikıraktı
+[   0.935] C5 BEKLEME boş A
+[   0.935] P2 A kilidini aldı
+[   0.935] P2 ÜRETİM A değer=237 doluluk=1/5
+[   0.935] P2 A kilidini kubDelikıraktı
+[   0.936] C5 A kilidini aldı
+[   0.936] C5 TÜKETİM A değer=237 doluluk=0/5
+[   0.936] C5 A kilidini kubDelikıraktı
+[   0.936] P1 A kilidini aldı
+[   0.936] P1 ÜRETİM A değer=238 doluluk=1/5
+[   0.936] P1 A kilidini kubDelikıraktı
+[   0.936] P3 B kilidini aldı
+[   0.936] P3 ÜRETİM B değer=239 doluluk=1/5
+[   0.936] P3 B kilidini kubDelikıraktı
+[   0.936] C1 A kilidini aldı
+[   0.936] C1 TÜKETİM A değer=238 doluluk=0/5
+[   0.936] C1 A kilidini kubDelikıraktı
+[   0.936] C3 A kilidini aldı
+[   0.936] C3 A kilidini kubDelikıraktı
+[   0.936] C3 BEKLEME boş A
+[   0.937] C2 B kilidini aldı
+[   0.937] C2 TÜKETİM B değer=239 doluluk=0/5
+[   0.937] C2 B kilidini kubDelikıraktı
+[   0.937] C4 B kilidini aldı
+[   0.937] C4 B kilidini kubDelikıraktı
+[   0.937] C4 BEKLEME boş B
+[   0.937] P4 B kilidini aldı
+[   0.937] P4 ÜRETİM B değer=240 doluluk=1/5
+[   0.937] P4 B kilidini kubDelikıraktı
+[   0.937] C4 B kilidini aldı
+[   0.937] C4 TÜKETİM B değer=240 doluluk=0/5
+[   0.937] C4 B kilidini kubDelikıraktı
+[   0.951] C4 B kilidini aldı
+[   0.951] C4 B kilidini kubDelikıraktı
+[   0.951] C4 BEKLEME boş B
+[   0.951] P3 B kilidini aldı
+[   0.951] P3 ÜRETİM B değer=241 doluluk=1/5
+[   0.951] P3 B kilidini kubDelikıraktı
+[   0.951] C4 B kilidini aldı
+[   0.952] C4 TÜKETİM B değer=241 doluluk=0/5
+[   0.952] C4 B kilidini kubDelikıraktı
+[   0.952] P4 B kilidini aldı
+[   0.952] P4 ÜRETİM B değer=242 doluluk=1/5
+[   0.952] P4 B kilidini kubDelikıraktı
+[   0.952] C1 A kilidini aldı
+[   0.952] C1 A kilidini kubDelikıraktı
+[   0.952] C1 BEKLEME boş A
+[   0.952] C5 A kilidini aldı
+[   0.952] C5 A kilidini kubDelikıraktı
+[   0.952] C5 BEKLEME boş A
+[   0.952] P2 A kilidini aldı
+[   0.952] P2 ÜRETİM A değer=243 doluluk=1/5
+[   0.952] P2 A kilidini kubDelikıraktı
+[   0.952] C5 A kilidini aldı
+[   0.953] C5 TÜKETİM A değer=243 doluluk=0/5
+[   0.953] C5 A kilidini kubDelikıraktı
+[   0.953] C2 B kilidini aldı
+[   0.953] C2 TÜKETİM B değer=242 doluluk=0/5
+[   0.953] C2 B kilidini kubDelikıraktı
+[   0.953] P1 A kilidini aldı
+[   0.953] P1 ÜRETİM A değer=244 doluluk=1/5
+[   0.953] P1 A kilidini kubDelikıraktı
+[   0.953] C1 A kilidini aldı
+[   0.953] C1 TÜKETİM A değer=244 doluluk=0/5
+[   0.953] C1 A kilidini kubDelikıraktı
+[   0.966] C5 A kilidini aldı
+[   0.967] C5 A kilidini kubDelikıraktı
+[   0.967] C5 BEKLEME boş A
+[   0.967] P4 B kilidini aldı
+[   0.967] P4 ÜRETİM B değer=245 doluluk=1/5
+[   0.967] P4 B kilidini kubDelikıraktı
+[   0.967] P2 A kilidini aldı
+[   0.967] P2 ÜRETİM A değer=246 doluluk=1/5
+[   0.967] P2 A kilidini kubDelikıraktı
+[   0.967] C5 A kilidini aldı
+[   0.967] C5 TÜKETİM A değer=246 doluluk=0/5
+[   0.967] C5 A kilidini kubDelikıraktı
+[   0.967] P3 B kilidini aldı
+[   0.968] P3 ÜRETİM B değer=247 doluluk=2/5
+[   0.968] P3 B kilidini kubDelikıraktı
+[   0.968] P1 A kilidini aldı
+[   0.968] P1 ÜRETİM A değer=248 doluluk=1/5
+[   0.968] P1 A kilidini kubDelikıraktı
+[   0.968] C4 B kilidini aldı
+[   0.968] C4 TÜKETİM B değer=245 doluluk=1/5
+[   0.968] C4 B kilidini kubDelikıraktı
+[   0.968] C3 A kilidini aldı
+[   0.968] C3 TÜKETİM A değer=248 doluluk=0/5
+[   0.968] C3 A kilidini kubDelikıraktı
+[   0.968] C1 A kilidini aldı
+[   0.968] C1 A kilidini kubDelikıraktı
+[   0.968] C1 BEKLEME boş A
+[   0.968] C2 B kilidini aldı
+[   0.968] C2 TÜKETİM B değer=247 doluluk=0/5
+[   0.969] C2 B kilidini kubDelikıraktı
+[   0.981] C2 B kilidini aldı
+[   0.981] C2 B kilidini kubDelikıraktı
+[   0.982] C2 BEKLEME boş B
+[   0.982] C3 A kilidini aldı
+[   0.982] C3 A kilidini kubDelikıraktı
+[   0.982] C3 BEKLEME boş A
+[   0.982] C5 A kilidini aldı
+[   0.982] C5 A kilidini kubDelikıraktı
+[   0.982] C5 BEKLEME boş A
+[   0.983] C4 B kilidini aldı
+[   0.983] C4 B kilidini kubDelikıraktı
+[   0.983] C4 BEKLEME boş B
+[   0.983] P4 B kilidini aldı
+[   0.983] P4 ÜRETİM B değer=249 doluluk=1/5
+[   0.983] P4 B kilidini kubDelikıraktı
+[   0.983] C4 B kilidini aldı
+[   0.983] C4 TÜKETİM B değer=249 doluluk=0/5
+[   0.983] C4 B kilidini kubDelikıraktı
+[   0.983] P2 A kilidini aldı
+[   0.983] P2 ÜRETİM A değer=250 doluluk=1/5
+[   0.983] P2 A kilidini kubDelikıraktı
+[   0.983] P3 B kilidini aldı
+[   0.984] P3 ÜRETİM B değer=251 doluluk=1/5
+[   0.984] P3 B kilidini kubDelikıraktı
+[   0.984] C1 A kilidini aldı
+[   0.984] C1 TÜKETİM A değer=250 doluluk=0/5
+[   0.984] C1 A kilidini kubDelikıraktı
+[   0.984] P1 A kilidini aldı
+[   0.984] P1 ÜRETİM A değer=252 doluluk=1/5
+[   0.984] P1 A kilidini kubDelikıraktı
+[   0.984] C3 A kilidini aldı
+[   0.984] C3 TÜKETİM A değer=252 doluluk=0/5
+[   0.984] C3 A kilidini kubDelikıraktı
+[   0.984] C2 B kilidini aldı
+[   0.984] C2 TÜKETİM B değer=251 doluluk=0/5
+[   0.984] C2 B kilidini kubDelikıraktı
+[   0.997] C2 B kilidini aldı
+[   0.997] C2 B kilidini kubDelikıraktı
+[   0.997] C2 BEKLEME boş B
+[   0.998] P1 A kilidini aldı
+[   0.998] P1 ÜRETİM A değer=253 doluluk=1/5
+[   0.998] P1 A kilidini kubDelikıraktı
+[   0.998] C3 A kilidini aldı
+[   0.998] C3 TÜKETİM A değer=253 doluluk=0/5
+[   0.998] C3 A kilidini kubDelikıraktı
+[   0.998] C1 A kilidini aldı
+[   0.998] C1 A kilidini kubDelikıraktı
+[   0.998] C1 BEKLEME boş A
+[   0.998] P4 B kilidini aldı
+[   0.998] P4 ÜRETİM B değer=254 doluluk=1/5
+[   0.998] P4 B kilidini kubDelikıraktı
+[   0.999] P2 A kilidini aldı
+[   0.999] P2 ÜRETİM A değer=255 doluluk=1/5
+[   0.999] P2 A kilidini kubDelikıraktı
+[   0.999] P3 B kilidini aldı
+[   0.999] P3 ÜRETİM B değer=256 doluluk=2/5
+[   0.999] P3 B kilidini kubDelikıraktı
+[   0.999] C5 A kilidini aldı
+[   0.999] C5 TÜKETİM A değer=255 doluluk=0/5
+[   0.999] C5 A kilidini kubDelikıraktı
+[   0.999] C4 B kilidini aldı
+[   0.999] C4 TÜKETİM B değer=254 doluluk=1/5
+[   0.999] C4 B kilidini kubDelikıraktı
+[   0.999] C2 B kilidini aldı
+[   0.999] C2 TÜKETİM B değer=256 doluluk=0/5
+[   0.999] C2 B kilidini kubDelikıraktı
+[   1.013] P3 B kilidini aldı
+[   1.013] P3 ÜRETİM B değer=257 doluluk=1/5
+[   1.013] P3 B kilidini kubDelikıraktı
+[   1.013] C4 B kilidini aldı
+[   1.013] C4 TÜKETİM B değer=257 doluluk=0/5
+[   1.013] C4 B kilidini kubDelikıraktı
+[   1.013] C5 A kilidini aldı
+[   1.013] C5 A kilidini kubDelikıraktı
+[   1.014] C5 BEKLEME boş A
+[   1.014] C2 B kilidini aldı
+[   1.014] C2 BEKLEME bariyer A
+[   1.014] P4 BEKLEME kilit B
+[   1.014] P1 A kilidini aldı
+[   1.014] P1 ÜRETİM A değer=259 doluluk=1/5
+[   1.014] P1 A kilidini kubDelikıraktı
+[   1.014] C3 A kilidini aldı
+[   1.014] C3 TÜKETİM A değer=259 doluluk=0/5
+[   1.014] C3 A kilidini kubDelikıraktı
+[   1.014] P2 A kilidini aldı
+[   1.014] P2 ÜRETİM A değer=260 doluluk=1/5
+[   1.014] P2 A kilidini kubDelikıraktı
+[   1.014] C1 A kilidini aldı
+[   1.014] C1 TÜKETİM A değer=260 doluluk=0/5
+[   1.015] C1 A kilidini kubDelikıraktı
+[   1.028] C3 A kilidini aldı
+[   1.028] C3 A kilidini kubDelikıraktı
+[   1.028] C3 BEKLEME boş A
+[   1.028] C4 BEKLEME kilit B
+[   1.029] P3 BEKLEME kilit B
+[   1.029] P1 A kilidini aldı
+[   1.029] P1 ÜRETİM A değer=262 doluluk=1/5
+[   1.029] P1 A kilidini kubDelikıraktı
+[   1.029] C1 A kilidini aldı
+[   1.029] C1 BEKLEME kilit B
+[   1.029] C5 BEKLEME kilit A
+[   1.029] C2 BEKLEME kilit A
+[   1.029] C3 BEKLEME kilit A
+[   1.029] P2 BEKLEME kilit A
+[   1.044] P1 BEKLEME kilit A
+[   1.091] DEADLOCK: döngüsel mutex beklemesi tespit edildi
+[   1.091] DEADLOCK kenarı: C1 -> C2 (B kilidi)
+[   1.091] DEADLOCK kenarı: C2 -> C1 (A kilidi)
+[   1.091] İZLEYİCİ bloke=9 kilit=9 boş=0 dolu=0 deadlock=evet
+[   2.183] İZLEYİCİ bloke=9 kilit=9 boş=0 dolu=0 deadlock=evet
+[   3.279] İZLEYİCİ bloke=9 kilit=9 boş=0 dolu=0 deadlock=evet
+[   4.369] İZLEYİCİ bloke=9 kilit=9 boş=0 dolu=0 deadlock=evet
+[   5.447] İZLEYİCİ bloke=9 kilit=9 boş=0 dolu=0 deadlock=evet
+[   6.540] İZLEYİCİ bloke=9 kilit=9 boş=0 dolu=0 deadlock=evet
+[   7.628] İZLEYİCİ bloke=9 kilit=9 boş=0 dolu=0 deadlock=evet
+[   8.720] İZLEYİCİ bloke=9 kilit=9 boş=0 dolu=0 deadlock=evet
+[   9.806] İZLEYİCİ bloke=9 kilit=9 boş=0 dolu=0 deadlock=evet
+[  10.903] İZLEYİCİ bloke=9 kilit=9 boş=0 dolu=0 deadlock=evet
+[  11.990] İZLEYİCİ bloke=9 kilit=9 boş=0 dolu=0 deadlock=evet
+[  13.086] İZLEYİCİ bloke=9 kilit=9 boş=0 dolu=0 deadlock=evet
+[  14.185] İZLEYİCİ bloke=9 kilit=9 boş=0 dolu=0 deadlock=evet
+[  15.274] İZLEYİCİ bloke=9 kilit=9 boş=0 dolu=0 deadlock=evet
+[  16.364] İZLEYİCİ bloke=9 kilit=9 boş=0 dolu=0 deadlock=evet
+[  17.456] İZLEYİCİ bloke=9 kilit=9 boş=0 dolu=0 deadlock=evet
+[  18.546] İZLEYİCİ bloke=9 kilit=9 boş=0 dolu=0 deadlock=evet
+[  19.638] İZLEYİCİ bloke=9 kilit=9 boş=0 dolu=0 deadlock=evet
+[  20.736] İZLEYİCİ bloke=9 kilit=9 boş=0 dolu=0 deadlock=evet
+[  21.808] İZLEYİCİ bloke=9 kilit=9 boş=0 dolu=0 deadlock=evet
+[  22.908] İZLEYİCİ bloke=9 kilit=9 boş=0 dolu=0 deadlock=evet
+[  24.004] İZLEYİCİ bloke=9 kilit=9 boş=0 dolu=0 deadlock=evet
+[  25.095] İZLEYİCİ bloke=9 kilit=9 boş=0 dolu=0 deadlock=evet
+[  26.194] İZLEYİCİ bloke=9 kilit=9 boş=0 dolu=0 deadlock=evet
+[  27.288] İZLEYİCİ bloke=9 kilit=9 boş=0 dolu=0 deadlock=evet
+[  28.380] İZLEYİCİ bloke=9 kilit=9 boş=0 dolu=0 deadlock=evet
+[  29.475] İZLEYİCİ bloke=9 kilit=9 boş=0 dolu=0 deadlock=evet
+[  30.567] İZLEYİCİ bloke=9 kilit=9 boş=0 dolu=0 deadlock=evet
+[  31.665] İZLEYİCİ bloke=9 kilit=9 boş=0 dolu=0 deadlock=evet
+[  32.760] İZLEYİCİ bloke=9 kilit=9 boş=0 dolu=0 deadlock=evet
+[  33.856] İZLEYİCİ bloke=9 kilit=9 boş=0 dolu=0 deadlock=evet
+[  34.922] İZLEYİCİ bloke=9 kilit=9 boş=0 dolu=0 deadlock=evet
+[  36.026] İZLEYİCİ bloke=9 kilit=9 boş=0 dolu=0 deadlock=evet
+[  37.121] İZLEYİCİ bloke=9 kilit=9 boş=0 dolu=0 deadlock=evet
+[  38.222] İZLEYİCİ bloke=9 kilit=9 boş=0 dolu=0 deadlock=evet
+[  39.324] İZLEYİCİ bloke=9 kilit=9 boş=0 dolu=0 deadlock=evet
+[  40.409] İZLEYİCİ bloke=9 kilit=9 boş=0 dolu=0 deadlock=evet
+[  41.505] İZLEYİCİ bloke=9 kilit=9 boş=0 dolu=0 deadlock=evet
+[  42.604] İZLEYİCİ bloke=9 kilit=9 boş=0 dolu=0 deadlock=evet
+[  43.709] İZLEYİCİ bloke=9 kilit=9 boş=0 dolu=0 deadlock=evet
+[  44.789] İZLEYİCİ bloke=9 kilit=9 boş=0 dolu=0 deadlock=evet
+[  45.864] İZLEYİCİ bloke=9 kilit=9 boş=0 dolu=0 deadlock=evet
+[  46.907] İZLEYİCİ bloke=9 kilit=9 boş=0 dolu=0 deadlock=evet
+[  47.988] İZLEYİCİ bloke=9 kilit=9 boş=0 dolu=0 deadlock=evet
+[  49.071] İZLEYİCİ bloke=9 kilit=9 boş=0 dolu=0 deadlock=evet
+[  50.154] İZLEYİCİ bloke=9 kilit=9 boş=0 dolu=0 deadlock=evet
+[  51.237] İZLEYİCİ bloke=9 kilit=9 boş=0 dolu=0 deadlock=evet
+[  52.327] İZLEYİCİ bloke=9 kilit=9 boş=0 dolu=0 deadlock=evet
+[  53.422] İZLEYİCİ bloke=9 kilit=9 boş=0 dolu=0 deadlock=evet
+[  54.521] İZLEYİCİ bloke=9 kilit=9 boş=0 dolu=0 deadlock=evet
+[  55.624] İZLEYİCİ bloke=9 kilit=9 boş=0 dolu=0 deadlock=evet
+[  56.718] İZLEYİCİ bloke=9 kilit=9 boş=0 dolu=0 deadlock=evet
+[  57.804] İZLEYİCİ bloke=9 kilit=9 boş=0 dolu=0 deadlock=evet
+[  58.891] İZLEYİCİ bloke=9 kilit=9 boş=0 dolu=0 deadlock=evet
+[  59.977] İZLEYİCİ bloke=9 kilit=9 boş=0 dolu=0 deadlock=evet
+[  60.008] BİTİŞ: bekleyen işçiler uyandırılıyor
+[  60.009] C2 B kilidini kubDelikıraktı
+[  60.010] C1 A kilidini kubDelikıraktı
+
+=== SONUÇ ===
+THREAD P1 produced=66 consumed=0 waits=1 blocked_s=58.965479 max_s=58.965479 lock_waits=1 empty_waits=0 full_waits=0 pending=0
+THREAD P2 produced=65 consumed=0 waits=1 blocked_s=58.980516 max_s=58.980516 lock_waits=1 empty_waits=0 full_waits=0 pending=0
+THREAD P3 produced=65 consumed=0 waits=1 blocked_s=58.980055 max_s=58.980055 lock_waits=1 empty_waits=0 full_waits=0 pending=0
+THREAD P4 produced=64 consumed=0 waits=1 blocked_s=58.994894 max_s=58.994894 lock_waits=1 empty_waits=0 full_waits=0 pending=0
+THREAD C1 produced=0 consumed=37 waits=31 blocked_s=59.431330 max_s=58.980391 lock_waits=1 empty_waits=30 full_waits=0 pending=0
+THREAD C2 produced=0 consumed=64 waits=35 blocked_s=59.034399 max_s=58.979517 lock_waits=1 empty_waits=33 full_waits=0 pending=0
+THREAD C3 produced=0 consumed=41 waits=33 blocked_s=59.376469 max_s=58.979391 lock_waits=1 empty_waits=32 full_waits=0 pending=0
+THREAD C4 produced=0 consumed=65 waits=40 blocked_s=59.028173 max_s=58.980878 lock_waits=1 empty_waits=39 full_waits=0 pending=0
+THREAD C5 produced=0 consumed=52 waits=37 blocked_s=59.210266 max_s=58.980813 lock_waits=1 empty_waits=36 full_waits=0 pending=0
+BUFFER A added=131 removed=130 remaining=1 peak=2 capacity=5
+BUFFER B added=129 removed=129 remaining=0 peak=2 capacity=5
+METRICS seconds=60.008065 produced=260 consumed=259 source=260 sink=259 remaining=1 pending=0 throughput=4.316086 sink_rate=4.316086 waits=180 avg_wait_ms=2955.564334 blocked_s=532.001580 avg_thread_blocked_s=59.111287 max_block_s=58.994894 contention=9 empty=170 full=0 deadlocks=1 deadlocks_per_min=0.999866 stalls=0
+CHECK buffer_balance=OK item_balance=OK
